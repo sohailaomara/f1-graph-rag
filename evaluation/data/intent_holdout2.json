@@ -1,0 +1,146 @@
+[
+ {
+  "question": "How many points did Jenson Button end 2009 with?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "Daniel Ricciardo's number of podiums in 2014",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "What was Kimi Raikkonen's win total in 2005?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "How many times has Valtteri Bottas stood on the podium in Melbourne?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "Alain Prost's wins at Interlagos",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "Give me Nico Hulkenberg's average result at Silverstone",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "How many points did Lotus collect in 2012?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "What was Brawn's win count in 2009?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "Show me Haas reliability between 2018 and 2022",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "Who had the upper hand, Rosberg or Hamilton?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Vettel against Webber as teammates",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Did Leclerc finish in front of Sainz more often in 2021?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Who was victorious at the 2013 Korean Grand Prix?",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Which constructor took the win at the 2014 Hungarian Grand Prix?",
+  "intent": "race_winner"
+ },
+ {
+  "question": "List the top three from the 2006 Chinese Grand Prix",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Which nation is the Red Bull Ring in?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "How many Grands Prix took place at Suzuka?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Who is the most successful driver at Interlagos?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Who occupied P1 on the grid at the 2018 Australian Grand Prix?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Which driver lost the most spots at the start of the 2019 Hungarian Grand Prix?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "How many front-row starts did Rubens Barrichello have in 2004?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "How many stops did Fernando Alonso make at the 2012 German Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Which tyre change took longest at the 2021 Hungarian Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Average stop duration at the 2016 Brazilian Grand Prix",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Name the winner of the 2009 drivers' title",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Who ended 2005 on top of the standings?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Which constructor won the 2011 championship?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Which drivers moved to a new team for 2017?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Who was racing for Red Bull in 2013?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Show who switched seats after the 2014 season",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Is Russell likely to get a podium at the 2023 Spanish Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "What is the probability that Hamilton finishes in the top three at the 2021 Qatar Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Forecast a podium for Ocon at the 2023 Mexican Grand Prix",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Who is the best driver of all time?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "Translate this sentence into French",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "What should I eat before a run?",
+  "intent": "out_of_scope"
+ }
+]

@@ -45,6 +45,34 @@ def intents():
         print(f"{name}: accuracy {accuracy_score(truth, p):.3f} on {len(items)} questions")
     pd.DataFrame({"question": [i["question"] for i in items], "truth": truth, **preds}).to_csv(OUT / "intent_predictions.csv", index=False)
 
+def fresh():
+    """Held-out intent sets written after the rules were frozen (intent_fresh, then intent_holdout2)."""
+    clf = IntentClassifier()
+    for name in ("intent_fresh", "intent_holdout2"):
+        items = load(name)
+        truth = [i["intent"] for i in items]
+        preds = {"rule_based": [predict_rule_based(i["question"]) for i in items],
+                 "embedding": [clf.predict_embedding(i["question"])["intent"] or "ask_rephrase" for i in items]}
+        for model, p in preds.items():
+            print(f"{name} {model}: accuracy {accuracy_score(truth, p):.3f} on {len(items)} questions")
+        pd.DataFrame({"question": [i["question"] for i in items], "truth": truth, **preds}).to_csv(OUT / f"{name}_predictions.csv", index=False)
+
+
+def coverage():
+    """Year-filtered circuit facts and head-to-head between non-teammates (needs Neo4j)."""
+    rows = []
+    for c in build_cases([{"turns": [x["question"]], "intent": x["intent"]} for x in load("coverage_cases")]):
+        exp = next(x["expect"] for x in load("coverage_cases") if x["question"] == c["question"])
+        rec = c["records"]
+        if isinstance(exp, dict):
+            ok = bool(rec) and all(float(rec[0].get(k, -1)) == v for k, v in exp.items())
+        else:
+            ok = bool(rec) if exp == "rows" else not rec
+        rows.append({"question": c["question"], "expected": exp, "records": json.dumps(rec[:2], default=str), "pass": ok})
+        print("PASS" if ok else "FAIL", "|", c["question"], "|", rec[:1])
+    pd.DataFrame(rows).to_csv(OUT / "coverage.csv", index=False)
+
+
 def build_cases(items):
     from retrieval.templates import GraphRetriever
     extractor, retriever = EntityExtractor("data"), GraphRetriever("config.txt")
@@ -176,7 +204,7 @@ def sheet():
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    stages = {"intents": intents, "llm": llm, "predict": predict, "sheet": sheet}
+    stages = {"intents": intents, "fresh": fresh, "llm": llm, "predict": predict, "sheet": sheet, "coverage": coverage}
     if sys.argv[1:] == ["rescore"]:
         OUT.mkdir(exist_ok=True)
         sys.exit(rescore())

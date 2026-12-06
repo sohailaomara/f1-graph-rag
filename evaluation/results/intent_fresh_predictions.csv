@@ -1,0 +1,49 @@
+question,truth,rule_based,embedding
+How many races did Fernando Alonso win in 2006?,driver_season_stats,driver_season_stats,constructor_performance
+Max Verstappen's points total for the 2022 season,driver_season_stats,driver_season_stats,driver_season_stats
+What was Kimi Raikkonen's best finish in 2007?,driver_season_stats,driver_season_stats,constructor_performance
+Tell me Nico Rosberg's season record for 2016,driver_season_stats,driver_season_stats,ask_rephrase
+How has Charles Leclerc performed at Monaco?,driver_circuit_record,driver_circuit_record,driver_circuit_record
+Lewis Hamilton's results at Interlagos,driver_circuit_record,driver_circuit_record,ask_rephrase
+Has Sebastian Vettel ever won at Suzuka?,driver_circuit_record,driver_circuit_record,driver_circuit_record
+Max Verstappen at the Red Bull Ring: how many podiums?,driver_circuit_record,driver_circuit_record,driver_season_stats
+How reliable was Williams in 2003?,constructor_performance,constructor_performance,constructor_performance
+Total points scored by Ferrari in 2017,constructor_performance,constructor_performance,season_champion
+What did Red Bull achieve in 2011 as a team?,constructor_performance,constructor_performance,ask_rephrase
+How many races did Mercedes win in 2020?,constructor_performance,constructor_performance,constructor_performance
+"Who was quicker, Alonso or Massa, when they shared a car at Ferrari?",head_to_head,head_to_head,head_to_head
+Rosberg versus Hamilton in 2016,head_to_head,head_to_head,head_to_head
+Which of Vettel and Ricciardo beat the other more often at Red Bull?,head_to_head,head_to_head,head_to_head
+Compare Max Verstappen with Sergio Perez,head_to_head,head_to_head,head_to_head
+Who won the 2008 Monaco Grand Prix?,race_winner,race_winner,race_winner
+Podium of the 2012 Belgian GP,race_winner,race_winner,ask_rephrase
+Who crossed the line first in the 2019 Japanese Grand Prix?,race_winner,race_winner,race_winner
+Top five at the 2015 Singapore Grand Prix,race_winner,race_winner,ask_rephrase
+Where is the Marina Bay circuit?,circuit_facts,circuit_facts,circuit_facts
+How many races were held at Monza?,circuit_facts,circuit_facts,circuit_facts
+Which country hosts the Albert Park circuit?,circuit_facts,circuit_facts,ask_rephrase
+Which driver has the most victories at Monaco?,circuit_facts,circuit_facts,driver_circuit_record
+Who started from pole at the 2021 Mexican Grand Prix?,qualifying_grid,qualifying_grid,qualifying_grid
+How many poles did Ayrton Senna take in 1990?,qualifying_grid,qualifying_grid,qualifying_grid
+Which driver climbed the most places at Spa in 2018?,qualifying_grid,qualifying_grid,ask_rephrase
+Who lost the most places from the grid at Baku in 2017?,qualifying_grid,qualifying_grid,qualifying_grid
+How long was the slowest stop at the 2020 Turkish Grand Prix?,pit_stops,pit_stops,pit_stops
+Pit stop count per driver at the 2017 Australian Grand Prix,pit_stops,pit_stops,pit_stops
+Show Lewis Hamilton's stops at the 2019 German Grand Prix,pit_stops,pit_stops,race_winner
+What was the shortest pit stop at the 2022 Miami Grand Prix?,pit_stops,pit_stops,pit_stops
+Who was the 2018 world champion?,season_champion,season_champion,race_winner
+Which team finished top of the constructors table in 2014?,season_champion,season_champion,season_team_changes
+Show the final top 3 drivers for 2013,season_champion,season_champion,season_champion
+Who collected the most wins during 2020?,season_champion,season_champion,ask_rephrase
+Who changed team ahead of the 2016 season?,season_team_changes,season_team_changes,season_team_changes
+Which drivers raced in 2012?,season_team_changes,season_team_changes,season_team_changes
+Who was in the Williams lineup in 2019?,season_team_changes,season_team_changes,season_team_changes
+Who left Mercedes for another team in 2025?,season_team_changes,season_team_changes,ask_rephrase
+Will Leclerc finish on the podium at the 2023 Monaco Grand Prix?,podium_prediction,podium_prediction,podium_prediction
+Predict Max Verstappen at the 2023 Italian Grand Prix,podium_prediction,podium_prediction,podium_prediction
+How likely is Piastri to reach the top three at the 2024 Hungarian Grand Prix?,podium_prediction,podium_prediction,podium_prediction
+Estimate Hamilton's podium chances at the 2022 Brazilian Grand Prix,podium_prediction,podium_prediction,ask_rephrase
+What time does the next race start in my city?,out_of_scope,out_of_scope,ask_rephrase
+Recommend a good F1 documentary,out_of_scope,out_of_scope,ask_rephrase
+How tall is Max Verstappen?,out_of_scope,out_of_scope,ask_rephrase
+Who will win next season?,out_of_scope,out_of_scope,out_of_scope

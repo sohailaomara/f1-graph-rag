@@ -1,0 +1,37 @@
+question,truth,rule_based,embedding
+How many points did Jenson Button end 2009 with?,driver_season_stats,driver_season_stats,driver_season_stats
+Daniel Ricciardo's number of podiums in 2014,driver_season_stats,driver_season_stats,driver_season_stats
+What was Kimi Raikkonen's win total in 2005?,driver_season_stats,driver_season_stats,ask_rephrase
+How many times has Valtteri Bottas stood on the podium in Melbourne?,driver_circuit_record,race_winner,driver_season_stats
+Alain Prost's wins at Interlagos,driver_circuit_record,driver_circuit_record,ask_rephrase
+Give me Nico Hulkenberg's average result at Silverstone,driver_circuit_record,driver_circuit_record,driver_circuit_record
+How many points did Lotus collect in 2012?,constructor_performance,driver_season_stats,constructor_performance
+What was Brawn's win count in 2009?,constructor_performance,driver_season_stats,constructor_performance
+Show me Haas reliability between 2018 and 2022,constructor_performance,constructor_performance,constructor_performance
+"Who had the upper hand, Rosberg or Hamilton?",head_to_head,out_of_scope,head_to_head
+Vettel against Webber as teammates,head_to_head,head_to_head,head_to_head
+Did Leclerc finish in front of Sainz more often in 2021?,head_to_head,head_to_head,head_to_head
+Who was victorious at the 2013 Korean Grand Prix?,race_winner,driver_circuit_record,race_winner
+Which constructor took the win at the 2014 Hungarian Grand Prix?,race_winner,constructor_performance,ask_rephrase
+List the top three from the 2006 Chinese Grand Prix,race_winner,out_of_scope,race_winner
+Which nation is the Red Bull Ring in?,circuit_facts,out_of_scope,ask_rephrase
+How many Grands Prix took place at Suzuka?,circuit_facts,out_of_scope,ask_rephrase
+Who is the most successful driver at Interlagos?,circuit_facts,out_of_scope,driver_season_stats
+Who occupied P1 on the grid at the 2018 Australian Grand Prix?,qualifying_grid,out_of_scope,qualifying_grid
+Which driver lost the most spots at the start of the 2019 Hungarian Grand Prix?,qualifying_grid,out_of_scope,race_winner
+How many front-row starts did Rubens Barrichello have in 2004?,qualifying_grid,out_of_scope,constructor_performance
+How many stops did Fernando Alonso make at the 2012 German Grand Prix?,pit_stops,pit_stops,ask_rephrase
+Which tyre change took longest at the 2021 Hungarian Grand Prix?,pit_stops,out_of_scope,pit_stops
+Average stop duration at the 2016 Brazilian Grand Prix,pit_stops,pit_stops,pit_stops
+Name the winner of the 2009 drivers' title,season_champion,race_winner,ask_rephrase
+Who ended 2005 on top of the standings?,season_champion,season_champion,season_champion
+Which constructor won the 2011 championship?,season_champion,season_champion,ask_rephrase
+Which drivers moved to a new team for 2017?,season_team_changes,constructor_performance,season_team_changes
+Who was racing for Red Bull in 2013?,season_team_changes,out_of_scope,season_team_changes
+Show who switched seats after the 2014 season,season_team_changes,season_team_changes,driver_season_stats
+Is Russell likely to get a podium at the 2023 Spanish Grand Prix?,podium_prediction,podium_prediction,podium_prediction
+What is the probability that Hamilton finishes in the top three at the 2021 Qatar Grand Prix?,podium_prediction,race_winner,podium_prediction
+Forecast a podium for Ocon at the 2023 Mexican Grand Prix,podium_prediction,driver_circuit_record,podium_prediction
+Who is the best driver of all time?,out_of_scope,out_of_scope,driver_season_stats
+Translate this sentence into French,out_of_scope,out_of_scope,ask_rephrase
+What should I eat before a run?,out_of_scope,out_of_scope,ask_rephrase

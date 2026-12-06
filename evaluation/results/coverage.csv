@@ -1,0 +1,7 @@
+question,expected,records,pass
+How many Grands Prix did Silverstone host between 2010 and 2019?,{'Total_Races': 10},"[{""Circuit"": ""Silverstone Circuit"", ""Location"": ""Silverstone"", ""Country"": ""UK"", ""Total_Races"": 10, ""First_Season"": 2010, ""Last_Season"": 2019}]",True
+How many Grands Prix has Monza hosted since 2015?,{'Total_Races': 10},"[{""Circuit"": ""Autodromo Nazionale di Monza"", ""Location"": ""Monza"", ""Country"": ""Italy"", ""Total_Races"": 10, ""First_Season"": 2015, ""Last_Season"": 2024}]",True
+Which driver has the most wins at Spa since 2000?,rows,"[{""Driver"": ""Lewis Hamilton"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Wins"": 5}, {""Driver"": ""Kimi R\u00e4ikk\u00f6nen"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Wins"": 4}]",True
+Max Verstappen vs Lewis Hamilton,rows,"[{""Driver_1"": ""Max Verstappen"", ""Driver_2"": ""Lewis Hamilton"", ""Shared_Races"": 208, ""Driver_1_Ahead"": 84, ""Driver_2_Ahead"": 124, ""Driver_1_Points"": 2912.5, ""Driver_2_Points"": 3334.5}]",True
+Fernando Alonso vs Max Verstappen,rows,"[{""Driver_1"": ""Fernando Alonso"", ""Driver_2"": ""Max Verstappen"", ""Shared_Races"": 168, ""Driver_1_Ahead"": 28, ""Driver_2_Ahead"": 140, ""Driver_1_Points"": 562.0, ""Driver_2_Points"": 2402.5}]",True
+Ayrton Senna vs Lewis Hamilton,empty,[],True

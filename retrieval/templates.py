@@ -128,9 +128,9 @@ def choose_template(intent, question, e):
     q = question.lower()
     has = lambda p: re.search(p, q)
     if intent == "race_winner":
-        return "race_top10" if has(r"top (10|ten)|finishers|full result|points scorers") else "race_podium"
+        return "race_top10" if has(r"top (10|ten|5|five)|finishers|full result|points scorers") else "race_podium"
     if intent == "circuit_facts":
-        return "circuit_most_wins" if has(r"most wins|won the most|most successful") else "circuit_facts"
+        return "circuit_most_wins" if has(r"most (wins|victor\w+)|won the most|most successful") else "circuit_facts"
     if intent == "qualifying_grid":
         if has(r"\bpoles?\b|started (first|on)"):
             return "pole_sitter" if has(r"\bwho\b") and e.get("race_id") else "driver_poles"

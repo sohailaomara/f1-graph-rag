@@ -33,18 +33,18 @@ INTENT_EXAMPLES = {
 
 # Order matters: the most specific patterns come first.
 RULES = [
-    (r"weather|recipe|cook|movie|football|election|salary|net worth|girlfriend|married|tyre pressure|\bwhy\b|stock price|\bjoke\b", "out_of_scope"),
-    (r"\bpredict|prediction|\bchances?\b|\bodds\b|\bwill\b.*\b(podium|top three|top 3)|\bcan\b.*\b(podium|top three|top 3)", "podium_prediction"),
-    (r"pit ?stops?|\bpitted\b|\bpit\b", "pit_stops"),
-    (r"head.to.head|ahead|\bversus\b|\bvs\b|compare|teammate|\bbeat\b|out.?perform|(placed|finish\w*) (higher|better|above|in front)", "head_to_head"),
-    (r"changed? teams?|switch|transfer|moved? teams?|drove for|drivers?( who| that)? (raced|competed|drove|per season)|line.?up", "season_team_changes"),
-    (r"championship|champion|standings|points leader|led the|top \d+ drivers|most (points|wins) in (19|20)\d\d|team scored the most|had the most (wins|points)", "season_champion"),
-    (r"\bpoles?\b|from the grid|gain|(lost|lose|dropped|drop)\w*.*(places|positions)|started (first|on)|qualif|\bq3\b", "qualifying_grid"),
-    (r"where is|located|location|which country|what country|how many (races|grands prix).*(held|hosted)|most wins at|first race at", "circuit_facts"),
-    (r"who won|who took (the )?(win|victory)|winner|podium (at|of)|on the podium|finishers|which team won|race result", "race_winner"),
-    (r"reliab|dependab|constructor|\bteam\b|did (ferrari|mclaren|williams|mercedes|red ?bull|renault|haas|alpine|aston martin)", "constructor_performance"),
-    (r"(average|best|record|wins?|victor\w+|podiums?|results?|done) .*\bat\b|\bat\b.*(average|record)", "driver_circuit_record"),
-    (r"points|\bwins?\b|victor\w+|\bwon\b|podiums?|career|season|average finish|\bdnf|retire", "driver_season_stats"),
+    (r"weather|recipe|cook|movie|football|election|salary|net worth|girlfriend|married|tyre pressure|\bwhy\b|stock price|\bjoke\b|next season|next year|who will win", "out_of_scope"),
+    (r"\bpredict|prediction|\bchances?\b|\bodds\b|\blikel|\b(reach|make|reaching) the (podium|top (three|3))|\bwill\b.*\b(podium|top three|top 3)|\bcan\b.*\b(podium|top three|top 3)", "podium_prediction"),
+    (r"pit ?stops?|\bpitted\b|\bpit\b|\bstops?\b", "pit_stops"),
+    (r"head.to.head|ahead(?! of (the )?(19|20)\d\d)|quicker|shared a (car|seat|team)|\bversus\b|\bvs\b|compare|teammate|\bbeat\b|out.?perform|(placed|finish\w*) (higher|better|above|in front)", "head_to_head"),
+    (r"changed? teams?|switch|transfer|moved? teams?|drove for|\bleft\b|\bjoined\b|drivers?( who| that)? (raced|competed|drove|per season)|line.?up", "season_team_changes"),
+    (r"championship|champion|standings|points leader|led the|top \d+ drivers|most (points|wins|victor\w+) (in|during|of) (19|20)\d\d|top of the|constructors.? (table|title)|team scored the most|had the most (wins|points)", "season_champion"),
+    (r"\bpoles?\b|from the grid|gain|climb\w*|made up|(lost|lose|dropped|drop)\w*.*(places|positions)|started (first|on)|qualif|\bq3\b", "qualifying_grid"),
+    (r"where is|located|location|which country|what country|how many (races|grands prix).*(held|hosted)|most (wins|victor\w+) at|first race at", "circuit_facts"),
+    (r"who won|who took (the )?(win|victory)|winner|podium (at|of)|on the podium|finishers|crossed the line|which team won|race result|top (three|five|ten|\d+) (at|of|in) the|(grand prix|gp).*top (three|five|ten|\d+)", "race_winner"),
+    (r"reliab|dependab|constructor|\bteam\b|did (ferrari|mclaren|williams|mercedes|red ?bull|renault|haas|alpine|aston martin)|(points|wins?|podiums?|races) .*\b(by|for) (ferrari|mclaren|williams|mercedes|red ?bull|renault)", "constructor_performance"),
+    (r"(average|best|record|wins?|won|victor\w+|podiums?|results?|done|perform\w*) .*\bat\b|\bat\b.*(average|record|podiums?|wins?|victor\w+)", "driver_circuit_record"),
+    (r"points|\bwins?\b|victor\w+|\bwon\b|podiums?|career|season|average finish|\bfinish\w*|\bdnf|retire", "driver_season_stats"),
 ]
 FOLLOW_UP = re.compile(r"^\s*(and\b|what about|how about|same for|also\b|in (19|20)\d\d|(19|20)\d\d\??$)|\b(he|his|him|they|their|there)\b")
 

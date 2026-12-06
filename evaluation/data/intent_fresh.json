@@ -1,0 +1,194 @@
+[
+ {
+  "question": "How many races did Fernando Alonso win in 2006?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "Max Verstappen's points total for the 2022 season",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "What was Kimi Raikkonen's best finish in 2007?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "Tell me Nico Rosberg's season record for 2016",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "How has Charles Leclerc performed at Monaco?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "Lewis Hamilton's results at Interlagos",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "Has Sebastian Vettel ever won at Suzuka?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "Max Verstappen at the Red Bull Ring: how many podiums?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "How reliable was Williams in 2003?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "Total points scored by Ferrari in 2017",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "What did Red Bull achieve in 2011 as a team?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "How many races did Mercedes win in 2020?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "Who was quicker, Alonso or Massa, when they shared a car at Ferrari?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Rosberg versus Hamilton in 2016",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Which of Vettel and Ricciardo beat the other more often at Red Bull?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Compare Max Verstappen with Sergio Perez",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Who won the 2008 Monaco Grand Prix?",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Podium of the 2012 Belgian GP",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Who crossed the line first in the 2019 Japanese Grand Prix?",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Top five at the 2015 Singapore Grand Prix",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Where is the Marina Bay circuit?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "How many races were held at Monza?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Which country hosts the Albert Park circuit?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Which driver has the most victories at Monaco?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Who started from pole at the 2021 Mexican Grand Prix?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "How many poles did Ayrton Senna take in 1990?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Which driver climbed the most places at Spa in 2018?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Who lost the most places from the grid at Baku in 2017?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "How long was the slowest stop at the 2020 Turkish Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Pit stop count per driver at the 2017 Australian Grand Prix",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Show Lewis Hamilton's stops at the 2019 German Grand Prix",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "What was the shortest pit stop at the 2022 Miami Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Who was the 2018 world champion?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Which team finished top of the constructors table in 2014?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Show the final top 3 drivers for 2013",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Who collected the most wins during 2020?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Who changed team ahead of the 2016 season?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Which drivers raced in 2012?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Who was in the Williams lineup in 2019?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Who left Mercedes for another team in 2025?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Will Leclerc finish on the podium at the 2023 Monaco Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Predict Max Verstappen at the 2023 Italian Grand Prix",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "How likely is Piastri to reach the top three at the 2024 Hungarian Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Estimate Hamilton's podium chances at the 2022 Brazilian Grand Prix",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "What time does the next race start in my city?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "Recommend a good F1 documentary",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "How tall is Max Verstappen?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "Who will win next season?",
+  "intent": "out_of_scope"
+ }
+]
