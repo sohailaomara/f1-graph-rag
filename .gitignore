@@ -1,0 +1,9 @@
+@"
+config.txt
+.env
+.venv/
+__pycache__/
+*.pyc
+evaluation/turn_logs.jsonl
+.streamlit/secrets.toml
+"@ | Set-Content .gitignore -Encoding utf8

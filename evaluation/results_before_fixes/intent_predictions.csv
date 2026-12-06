@@ -1,0 +1,61 @@
+question,truth,rule_based,embedding
+What was Charles Leclerc's points tally in 2023?,driver_season_stats,driver_season_stats,driver_season_stats
+Give me Sebastian Vettel's career win count,driver_season_stats,driver_season_stats,driver_season_stats
+How often did Valtteri Bottas finish on a podium during 2019?,driver_season_stats,driver_season_stats,driver_season_stats
+What was Lando Norris's average finish in 2022?,driver_season_stats,driver_season_stats,ask_rephrase
+Total points for Carlos Sainz in 2021,driver_season_stats,driver_season_stats,driver_season_stats
+What is Max Verstappen's average finishing position at Monza?,driver_circuit_record,driver_circuit_record,driver_circuit_record
+How many victories has Lewis Hamilton taken at Silverstone?,driver_circuit_record,out_of_scope,driver_circuit_record
+Fernando Alonso's podium record at Barcelona,driver_circuit_record,driver_circuit_record,driver_season_stats
+What is the best Daniel Ricciardo has managed at Monaco?,driver_circuit_record,driver_circuit_record,driver_circuit_record
+How well has Sergio Perez done at Baku?,driver_circuit_record,driver_circuit_record,qualifying_grid
+How dependable were McLaren from 2015 to 2018?,constructor_performance,out_of_scope,constructor_performance
+What points total did Mercedes reach in 2019?,constructor_performance,constructor_performance,ask_rephrase
+How many victories did Red Bull collect in 2013?,constructor_performance,constructor_performance,season_champion
+Give me the Renault team's reliability in 2020,constructor_performance,constructor_performance,ask_rephrase
+How many podiums did Ferrari take between 2000 and 2004?,constructor_performance,constructor_performance,ask_rephrase
+"Between George Russell and Lewis Hamilton, who placed higher more times?",head_to_head,out_of_scope,head_to_head
+Leclerc vs Sainz at Ferrari,head_to_head,head_to_head,head_to_head
+Did Alonso outperform Stroll in 2023?,head_to_head,head_to_head,constructor_performance
+How did Button and Hamilton stack up as teammates?,head_to_head,head_to_head,head_to_head
+Compare Gasly with Ocon in 2023,head_to_head,head_to_head,head_to_head
+Who took victory at the 2022 Hungarian Grand Prix?,race_winner,out_of_scope,ask_rephrase
+Name the top three finishers of the 2017 Brazilian Grand Prix,race_winner,race_winner,race_winner
+Which team won the 2020 British Grand Prix?,race_winner,race_winner,race_winner
+Show the top ten finishers of the 2021 Dutch Grand Prix,race_winner,race_winner,race_winner
+Winner of the 2016 Spanish GP,race_winner,race_winner,race_winner
+In which country is the Hungaroring?,circuit_facts,circuit_facts,ask_rephrase
+How many Grands Prix has Silverstone hosted?,circuit_facts,circuit_facts,driver_circuit_record
+Whereabouts is Interlagos located?,circuit_facts,circuit_facts,ask_rephrase
+"Who has won the most at Spa, I mean most wins at Spa?",circuit_facts,circuit_facts,circuit_facts
+What country is the Suzuka track in?,circuit_facts,circuit_facts,circuit_facts
+Which driver made up the most places from the grid at Silverstone in 2021?,qualifying_grid,qualifying_grid,driver_circuit_record
+Who was on pole for the 2022 French Grand Prix?,qualifying_grid,qualifying_grid,qualifying_grid
+Count of pole positions for Lewis Hamilton in 2016,qualifying_grid,qualifying_grid,qualifying_grid
+Who dropped the most positions at Monza in 2019?,qualifying_grid,out_of_scope,circuit_facts
+Biggest gain from grid to flag at Interlagos in 2022,qualifying_grid,qualifying_grid,qualifying_grid
+Quickest pit stop of the 2021 Italian Grand Prix?,pit_stops,pit_stops,pit_stops
+What was the mean number of pit stops per driver at the 2022 Spanish Grand Prix?,pit_stops,pit_stops,pit_stops
+Show Verstappen's pit stops in the 2021 French Grand Prix,pit_stops,pit_stops,pit_stops
+Which was the longest pit stop at the 2019 British Grand Prix?,pit_stops,pit_stops,pit_stops
+Fastest stop at the 2018 Chinese Grand Prix pit lane,pit_stops,pit_stops,pit_stops
+Who topped the championship in 2012?,season_champion,season_champion,season_champion
+Give the top 5 drivers of the 2015 standings,season_champion,season_champion,season_champion
+Which driver had the most wins in 2004?,season_champion,season_champion,season_champion
+Which constructor was champion on points in 2008?,season_champion,season_champion,season_champion
+Who was points leader for 2010?,season_champion,season_champion,season_champion
+Which drivers switched teams from 2022 to 2023?,season_team_changes,season_team_changes,season_team_changes
+Who moved teams between 2018 and 2019?,season_team_changes,season_team_changes,season_team_changes
+List the drivers who competed in 2005,season_team_changes,out_of_scope,ask_rephrase
+Who drove for McLaren in 2010?,season_team_changes,season_team_changes,ask_rephrase
+Which drivers transferred for the 2021 season?,season_team_changes,season_team_changes,season_team_changes
+Predict Hamilton at the 2023 British Grand Prix,podium_prediction,podium_prediction,podium_prediction
+What are the chances of Alonso reaching the podium at the 2023 Monaco Grand Prix?,podium_prediction,podium_prediction,podium_prediction
+Will Sainz make the podium at the 2024 Italian Grand Prix?,podium_prediction,podium_prediction,podium_prediction
+"Forecast: Russell starting P3 at the 2024 Austrian Grand Prix, predict podium",podium_prediction,podium_prediction,podium_prediction
+Can Norris finish top three at the 2024 Dutch Grand Prix?,podium_prediction,podium_prediction,podium_prediction
+Is it going to rain in Cairo tomorrow?,out_of_scope,out_of_scope,ask_rephrase
+How do I cook koshari?,out_of_scope,out_of_scope,out_of_scope
+What is Lewis Hamilton's net worth?,out_of_scope,out_of_scope,out_of_scope
+Who is Charles Leclerc's girlfriend?,out_of_scope,out_of_scope,out_of_scope
+Which football club won the league?,out_of_scope,out_of_scope,out_of_scope

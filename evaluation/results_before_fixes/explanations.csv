@@ -1,0 +1,172 @@
+model,driver_id,race,probability,class,actual_finish,fidelity,causal_flag,explanation
+openai/gpt-oss-120b,830,2024 Bahrain Grand Prix,0.8437122725547794,Podium,1,0.3333333333333333,True,"**What lifted the podium odds**
+
+| Feature (readable label) | How much it nudged the chance up* |
+|--------------------------|-----------------------------------|
+| **Starting‑grid position (log‑scaled)** | +0.23 ≈ 23 percentage points |
+| **Qualifying position** | +0.22 ≈ 22 percentage points |
+| **Driver’s recent form** | +0.14 ≈ 14 percentage points |
+| **Team’s recent form** | +0.11 ≈ 11 percentage points |
+| **Circuit front‑row rate** | +0.00 ≈ 1 percentage point (very small) |
+
+\*SHAP contributions are expressed as changes in the model’s predicted probability (0.10 = 10 points).  
+
+**What pulled it down**
+
+The local explanation shows **no feature with a negative SHAP contribution**, so nothing in this snapshot dragged the podium probability lower.
+
+*Remember: these numbers tell us what the model relied on to reach 84.4 % confidence, not what actually caused a podium.*"
+openai/gpt-oss-20b,830,2024 Bahrain Grand Prix,0.8437122725547794,Podium,1,1.0,False,"**What lifted the podium chance?**  
+- **Grid position (log scale)** – starting from the very front gave the model a +22.5 % bump.  
+- **Qualifying position** – a pole‑position entry added another +22.2 %.  
+- **Driver recent form** – the driver’s strong recent results pushed the odds up by about +13.7 %.  
+- **Team recent form** – the team’s recent performance added roughly +10.8 %.  
+- **Circuit front‑row rate** – the track’s history of front‑row starts contributed a tiny +0.1 %.  
+
+**What didn’t help (or was neutral)?**  
+No other listed feature had a noticeable negative impact; the home‑race flag, penalties, or circuit rate were essentially neutral in this case. The model’s confidence comes mainly from the driver’s pole position and the team’s solid recent form."
+qwen/qwen3.8-27b,830,2024 Bahrain Grand Prix,0.8437122725547794,Podium,1,0.6666666666666666,True,"The model predicts an 84.4% chance of a podium, driven primarily by three factors. First, starting from pole position (Grid position) added roughly 22.5 points to the probability. Second, securing first place in qualifying (Qualifying position) contributed another 22.1 points. Third, the driver’s strong recent form (Driver recent form) boosted the odds by about 13.7 points.
+
+Team recent form also helped, adding 10.8 points. In contrast, the circuit’s historical front-row rate (Circuit front-row rate) had a negligible impact, adding only 0.1 points. Notably, there were no features that pushed the probability down in this specific prediction; all listed contributions were positive. These statistical inputs explain the model’s confidence but are not the physical causes of the race result."
+openai/gpt-oss-120b,846,2024 Miami Grand Prix,0.31460980317433507,Not Podium,1,0.3333333333333333,False,"**What lifted the podium chance**
+
+| Feature (readable label) | How much it added |
+|--------------------------|-------------------|
+| Qualifying position = 5th | ≈ +9.8 points (0.0978) |
+| Team’s recent form = 0.159 | ≈ +5.9 points (0.0588) |
+| Driver’s recent form = 0.306 | ≈ +3.1 points (0.0309) |
+
+**What pulled the chance down**
+
+| Feature (readable label) | How much it subtracted |
+|--------------------------|------------------------|
+| Grid‑position (log‑scaled) ≈ 1.61 | ≈ ‑2.5 points (‑0.0246) |
+| Difference between grid and qualifying (0) | ≈ ‑0.5 points (‑0.0005) |
+
+All together these pushes give a final podium probability of about **31 %**, which the model classifies as “Not Podium”. The biggest boost comes from the strong qualifying slot, while the log‑scaled grid position slightly drags the odds down."
+openai/gpt-oss-20b,846,2024 Miami Grand Prix,0.31460980317433507,Not Podium,1,1.0,False,"**What lifted the podium chance?**  
+- **Qualifying position (5th)** – +9.8 pts (about 10 % of the 31.5 % probability).  
+- **Team recent form** – +5.9 pts.  
+- **Driver recent form** – +3.1 pts.  
+
+**What pulled it down?**  
+- **Grid position (log‑scale)** – –2.5 pts (the log of 5th place).  
+- **Grid minus qualifying** – –0.05 pts (negligible).  
+
+So the model thinks a good qualifying spot and solid recent performances give the driver a decent 31 % chance of the podium, but starting a bit further back on the grid drags that probability down. The circuit’s front‑row rate and home‑race flag are almost irrelevant here."
+qwen/qwen3.8-27b,846,2024 Miami Grand Prix,0.31460980317433507,Not Podium,1,1.0,False,"The model predicts a 31.5% chance of a podium, classifying this as ""Not Podium.""
+
+Qualifying position was the biggest positive factor, adding nearly 10 points to the probability. Team recent form also helped, contributing about 6 points, while driver recent form added roughly 3 points.
+
+On the downside, the grid position (log scale) slightly reduced the probability by about 2.5 points. The difference between grid and qualifying positions had a negligible negative impact.
+
+Overall, strong qualifying and team performance boosted the odds, but the starting grid position kept the final probability below the podium threshold."
+openai/gpt-oss-120b,1,2024 British Grand Prix,0.5673279509552851,Podium,1,0.6666666666666666,False,"**Features that lifted the podium chance**
+
+| Feature (readable label) | Value used | Approx. SHAP lift |
+|--------------------------|------------|-------------------|
+| Qualifying position      | 2 (2nd on the grid) | +0.17 ≈ 17 percentage points |
+| Grid position (log‑scale) | 0.69 (log of start‑grid) | +0.13 ≈ 13 pp |
+| Team recent form         | 0.20 (Mercedes’ recent form) | +0.10 ≈ 10 pp |
+| Circuit front‑row rate   | 0.60 (how often the front row starts on this track) | +0.02 ≈ 2 pp |
+| Driver recent form       | 0.18 (Hamilton’s recent form) | +0.01 ≈ 1 pp |
+
+**Features that pulled the probability down**
+
+None of the displayed SHAP contributions are negative, so every listed factor pushed the model’s podium probability upward. The overall predicted chance is 56.7 %, landing the model in the “Podium” class."
+openai/gpt-oss-20b,1,2024 British Grand Prix,0.5673279509552851,Podium,1,0.6666666666666666,False,"**What lifted the podium chance?**  
+- **Qualifying position (2nd)** – the biggest boost, about **+17 %**.  
+- **Starting grid position (log‑scale)** – next strongest, roughly **+13 %**.  
+- **Team recent form** – adds about **+10 %**.  
+- **Circuit front‑row rate** – a modest lift of **+2 %**.  
+- **Driver recent form** – a tiny bump of **+1 %**.  
+
+**What pulled it down?**  
+None of the listed features pushed the probability down; all local SHAP contributions were positive. The model’s baseline probability was lower, and these five factors together raised it to the 56.7 % podium chance."
+qwen/qwen3.8-27b,1,2024 British Grand Prix,0.5673279509552851,Podium,1,0.6666666666666666,True,"The model predicts a 56.7% chance of a podium for Lewis Hamilton at Silverstone. Several factors pushed this probability up. The biggest boost came from his **Qualifying position** (P2), adding roughly 17 points to the likelihood. His **Grid position** (also P2) contributed another 13 points. **Team recent form** added about 10 points, while the **Circuit front-row rate** and **Driver recent form** provided smaller boosts of 2 and 1 point, respectively.
+
+Notably, the **Home race** status did not significantly influence the prediction, as it is not listed among the top contributors. The model relies heavily on qualifying performance and team consistency, which aligns with Hamilton’s strong historical record at this circuit. These features are statistical indicators the model uses to estimate odds, not direct causes of the result."
+openai/gpt-oss-120b,4,2024 Monaco Grand Prix,0.007106066590338159,Not Podium,11,1.0,False,"**What pushed the chance of a podium up**
+
+| Feature (readable label) | Value | Approx. SHAP impact |
+|---------------------------|-------|---------------------|
+| Circuit front‑row rate    | 0.5405 | **+0.2 %** (tiny lift) |
+
+**What pulled the chance down**
+
+| Feature (readable label) | Value | Approx. SHAP impact |
+|---------------------------|-------|---------------------|
+| Qualifying position       | 16 th | **‑5.96 %** |
+| Team recent form          | 0.0682| **‑3.30 %** |
+| Grid position (log scale) | 2.6391| **‑2.94 %** |
+| Driver recent form        | 0.0562| **‑2.62 %** |
+
+All the negative contributions together knock the podium probability from a baseline of about 7 % (the model’s “average” chance) down to **0.7 %**, so the model classifies the driver as **Not Podium**. The only modest positive signal is the circuit’s relatively high front‑row rate, but it’s far outweighed by the poor qualifying slot, modest team/driver form and the low starting grid position."
+openai/gpt-oss-20b,4,2024 Monaco Grand Prix,0.007106066590338159,Not Podium,11,0.6666666666666666,False,"**What tipped the odds?**
+
+| Feature (label) | Value | Effect on podium chance |
+|-----------------|-------|--------------------------|
+| **Qualifying position** | 16th | **‑5.9 %** – starting further back hurts the odds. |
+| **Team recent form** | 0.07 | **‑3.3 %** – the team’s recent results are weak. |
+| **Grid position (log‑scale)** | 2.64 | **‑2.9 %** – a log‑scaled grid penalty again pulls the probability down. |
+| **Driver recent form** | 0.06 | **‑2.6 %** – the driver’s recent finishes are modest. |
+| **Circuit front‑row rate** | 0.54 | **+0.2 %** – a decent front‑row rate gives a tiny lift. |
+
+The model’s overall podium probability is only **0.7 %**, so it predicts “Not Podium.” The biggest negative pushes come from qualifying and team form, while the circuit’s front‑row rate gives a small positive bump."
+qwen/qwen3.8-27b,4,2024 Monaco Grand Prix,0.007106066590338159,Not Podium,11,0.6666666666666666,False,"The model predicts a very low 0.7% chance of a podium for Fernando Alonso at Monaco. Several factors significantly dragged this probability down. The biggest negative factor was his **Qualifying position** (16th), which reduced the odds by nearly 6 points. This was followed by weak **Team recent form** (down 3.3 points) and his **Grid position** (down 2.9 points). His personal **Driver recent form** also hurt the prediction, lowering it by 2.6 points.
+
+The only feature that helped was the **Circuit front-row rate**, which added a tiny 0.2 points to the probability. Overall, the model relies heavily on qualifying performance and recent form, both of which are currently unfavorable for this race."
+openai/gpt-oss-120b,840,2024 Italian Grand Prix,0.008235200688570596,Not Podium,19,0.6666666666666666,False,"**Features that pushed the podium chance down**
+
+| Feature (readable label) | SHAP contribution (≈) |
+|--------------------------|-----------------------|
+| Qualifying position (17th) | –0.056  (‑5.6 pts) |
+| Team recent form (0.068) | –0.034  (‑3.4 pts) |
+| Grid position – log‑scaled (≈2.83) | –0.030  (‑3.0 pts) |
+| Driver recent form (0.056) | –0.026  (‑2.6 pts) |
+
+**Feature that nudged the chance up**
+
+| Feature (readable label) | SHAP contribution (≈) |
+|--------------------------|-----------------------|
+| Circuit front‑row rate (≈0.52) | +0.003  (+0.3 pts) |
+
+All other inputs (home race, grid‑penalty, etc.) had negligible impact. The net effect is a very low podium probability (≈0.8 %)."
+openai/gpt-oss-20b,840,2024 Italian Grand Prix,0.008235200688570596,Not Podium,19,0.6666666666666666,False,"**What the model thinks matters**
+
+- **Qualifying position (17th)** – pulls the podium chance **down by ~5.6 points**.  
+- **Team recent form (0.068)** – pulls it **down by ~3.4 points**.  
+- **Grid position (log‑scale 2.83)** – pulls it **down by ~3.0 points**.  
+- **Driver recent form (0.056)** – pulls it **down by ~2.6 points**.  
+- **Circuit front‑row rate (0.52)** – nudges it **up by ~0.3 points**.
+
+The net effect is a very low 0.8 % podium probability, so the model classifies the race as **Not Podium**. These numbers show which factors the model weighs most (qualifying, grid, team, driver) and how they shift the odds."
+qwen/qwen3.8-27b,840,2024 Italian Grand Prix,0.008235200688570596,Not Podium,19,0.6666666666666666,False,"The model predicts a very low 0.8% chance of a podium for Lance Stroll at Monza. Several factors significantly dragged this probability down. The biggest negative factor was his **Qualifying position** (17th), which reduced the odds by about 5.6 points. This was followed by weak **Team recent form** (down 3.4 points) and his **Grid position** (down 3.0 points). His personal **Driver recent form** also hurt the prediction, lowering it by 2.6 points.
+
+The only feature that helped was the **Circuit front-row rate**, which added a tiny 0.3 points to the probability. Overall, starting from the back of the grid combined with poor recent performance for both the driver and Aston Martin makes a podium finish highly unlikely."
+openai/gpt-oss-120b,807,2024 Dutch Grand Prix,0.007254852371371664,Not Podium,11,0.6666666666666666,True,"**Podium chance:** 0.7 % → **Predicted class:** Not Podium  
+
+**What pushed the odds down** (negative SHAP ≈ points, 0.10 = 10 points)  
+
+- **Qualifying position = 13th** – ‑5.85 points  
+- **Team recent form ≈ 0.07** – ‑3.36 points  
+- **Starting‑grid position (log‑scaled) ≈ 2.48** – ‑3.07 points  
+- **Driver recent form ≈ 0.06** – ‑2.47 points  
+
+**What nudged the odds up** (positive contribution)  
+
+- **Circuit front‑row rate ≈ 0.61** – +0.16 points  
+
+All other inputs had negligible effect. The model therefore sees a very low chance of a podium for Nico Hülkenberg at Zandvoort, mainly because of his mid‑grid start, modest recent form for both driver and Haas, and a qualifying slot outside the front row."
+openai/gpt-oss-20b,807,2024 Dutch Grand Prix,0.007254852371371664,Not Podium,11,0.6666666666666666,False,"**What the model thinks matters**
+
+- **Qualifying position (13th)** – pulls the podium chance down by about **5.9 %**.  
+- **Team recent form** – another **3.4 %** drop.  
+- **Grid position (log‑scale 2.48)** – reduces it by roughly **3.1 %**.  
+- **Driver recent form** – a **2.5 %** hit.  
+- **Circuit front‑row rate (0.61)** – gives a tiny lift of about **0.2 %**.
+
+So the big negatives are the poor qualifying spot and the modest team/driver form, while the circuit’s front‑row rate offers a very small boost. The model’s overall podium probability is only **0.7 %**, and it predicts “Not Podium.”"
+qwen/qwen3.8-27b,807,2024 Dutch Grand Prix,0.007254852371371664,Not Podium,11,0.6666666666666666,False,"The model predicts a very low 0.7% chance of a podium for Nico Hülkenberg at Zandvoort. Several factors significantly dragged this probability down. The biggest negative factor was his **Qualifying position** (13th), which reduced the odds by about 5.9 points. This was followed by weak **Team recent form**, lowering the chance by 3.4 points, and his **Grid position** (12th), which cut the probability by 3.1 points. Additionally, his personal **Driver recent form** subtracted another 2.5 points.
+
+The only feature that helped, albeit slightly, was the **Circuit front-row rate**, which added a negligible 0.2 points to the total. Overall, the combination of a mid-pack qualifying result and poor recent performance for both the driver and Haas F1 Team made a podium finish highly unlikely in this model's view."

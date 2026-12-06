@@ -1,0 +1,7 @@
+model,prompt,correctness,faithfulness,refusal,latency_sec,input_tokens,output_tokens
+openai/gpt-oss-120b,few_shot,1.0,1.0,1.0,4.566,448.548,168.677
+openai/gpt-oss-120b,zero_shot,1.0,0.935,1.0,1.983,300.806,214.194
+openai/gpt-oss-20b,few_shot,1.0,1.0,1.0,5.322,448.548,259.452
+openai/gpt-oss-20b,zero_shot,1.0,1.0,1.0,2.216,292.548,254.355
+qwen/qwen3.8-27b,few_shot,1.0,1.0,1.0,4.013,427.2,67.667
+qwen/qwen3.8-27b,zero_shot,1.0,1.0,1.0,3.902,250.194,92.032

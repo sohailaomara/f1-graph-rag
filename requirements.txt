@@ -1,0 +1,13 @@
+streamlit
+neo4j
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+shap
+sentence-transformers
+groq
+python-dotenv
+networkx
+matplotlib
+certifi

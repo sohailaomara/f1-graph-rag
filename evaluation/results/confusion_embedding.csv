@@ -1,0 +1,13 @@
+,circuit_facts,constructor_performance,driver_circuit_record,driver_season_stats,head_to_head,out_of_scope,pit_stops,podium_prediction,qualifying_grid,race_winner,season_champion,season_team_changes,ask_rephrase
+circuit_facts,2,0,1,0,0,0,0,0,0,0,0,0,2
+constructor_performance,0,1,0,0,0,0,0,0,0,0,1,0,3
+driver_circuit_record,0,0,3,1,0,0,0,0,1,0,0,0,0
+driver_season_stats,0,0,0,4,0,0,0,0,0,0,0,0,1
+head_to_head,0,1,0,0,4,0,0,0,0,0,0,0,0
+out_of_scope,0,0,0,0,0,4,0,0,0,0,0,0,1
+pit_stops,0,0,0,0,0,0,5,0,0,0,0,0,0
+podium_prediction,0,0,0,0,0,0,0,5,0,0,0,0,0
+qualifying_grid,1,0,1,0,0,0,0,0,3,0,0,0,0
+race_winner,0,0,0,0,0,0,0,0,0,4,0,0,1
+season_champion,0,0,0,0,0,0,0,0,0,0,5,0,0
+season_team_changes,0,0,0,0,0,0,0,0,0,0,0,3,2

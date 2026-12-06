@@ -1,0 +1,389 @@
+item,intent,question,model,answer,rater1_fluency_1_5,rater2_fluency_1_5,causal_language_yn
+1,driver_season_stats,What was Charles Leclerc's points tally in 2023?,openai/gpt-oss-120b,"In the 2023 season, Charles Leclerc scored **185.0 points** (Grand Prix results only; sprint races are excluded).",,,
+1,driver_season_stats,What was Charles Leclerc's points tally in 2023?,openai/gpt-oss-20b,"In the 2023 season, Charles Leclerc scored **185.0 points** (Grand Prix results only; sprint races excluded).",,,
+1,driver_season_stats,What was Charles Leclerc's points tally in 2023?,qwen/qwen3.8-27b,"In the 2023 season, Charles Leclerc scored 185.0 points (Grand Prix results only; sprints excluded).",,,
+2,driver_season_stats,Give me Sebastian Vettel's career win count,openai/gpt-oss-120b,Sebastian Vettel recorded **53** Grand Prix wins in the period covered by the data (from the 2007 season through the 2022 season). These figures reflect only standard Grand Prix results; sprint races are not included.,,,
+2,driver_season_stats,Give me Sebastian Vettel's career win count,openai/gpt-oss-20b,"In the 2007‑2022 seasons, Sebastian Vettel won **53** Grand Prix races (sprints excluded).",,,
+2,driver_season_stats,Give me Sebastian Vettel's career win count,qwen/qwen3.8-27b,"According to the data, Sebastian Vettel has 53 wins. This figure covers his career from the 2007 season to the 2022 season and includes Grand Prix results only; sprint races are excluded.",,,
+3,driver_season_stats,How often did Valtteri Bottas finish on a podium during 2019?,openai/gpt-oss-120b,"In the 2019 season, **Valtteri Bottas** finished on the podium **15** times (Grand Prix results only; sprint races excluded).",,,
+3,driver_season_stats,How often did Valtteri Bottas finish on a podium during 2019?,openai/gpt-oss-20b,"In the 2019 season, Valtteri Bottas finished on a podium 15 times (Grand Prix results only; sprint races excluded).",,,
+3,driver_season_stats,How often did Valtteri Bottas finish on a podium during 2019?,qwen/qwen3.8-27b,"In the 2019 season, Valtteri Bottas finished on a podium 15 times (Grand Prix results only; sprints excluded).",,,
+4,driver_season_stats,What was Lando Norris's average finish in 2022?,openai/gpt-oss-120b,"In the 2022 season, Lando Norris had an average finish of 8.77 (Grand Prix results only; sprint races are excluded).",,,
+4,driver_season_stats,What was Lando Norris's average finish in 2022?,openai/gpt-oss-20b,"In the 2022 season, Lando Norris had an average finish of **8.77** (Grand Prix results only; sprint races excluded).",,,
+4,driver_season_stats,What was Lando Norris's average finish in 2022?,qwen/qwen3.8-27b,"In the 2022 season, Lando Norris had an average finish of 8.77 (Grand Prix results only; sprints excluded).",,,
+5,driver_circuit_record,What is Max Verstappen's average finishing position at Monza?,openai/gpt-oss-120b,Max Verstappen’s average finishing position at the Autodromo Nazionale di Monza is **8.5**. This figure covers his Grand Prix results (sprint races excluded) from the 2015 season through the 2024 season.,,,
+5,driver_circuit_record,What is Max Verstappen's average finishing position at Monza?,openai/gpt-oss-20b,"Max Verstappen’s average finishing position at Monza is **8.5**.  
+This figure covers the seasons **2015 to 2024** and is based on **Grand Prix results only** (sprint races excluded).",,,
+5,driver_circuit_record,What is Max Verstappen's average finishing position at Monza?,qwen/qwen3.8-27b,"Based on the retrieved data, Max Verstappen's average finishing position at the Autodromo Nazionale di Monza is 8.5. This figure covers the seasons from 2015 to 2024, based on 10 entries (Grand Prix results only; sprints excluded).",,,
+6,driver_circuit_record,How many victories has Lewis Hamilton taken at Silverstone?,openai/gpt-oss-120b,"Lewis Hamilton has taken **9 victories** at the **Silverstone Circuit**.  
+These figures cover his entries from **2007 to 2024** and reflect **Grand Prix results only** (sprint races are excluded).",,,
+6,driver_circuit_record,How many victories has Lewis Hamilton taken at Silverstone?,openai/gpt-oss-20b,Lewis Hamilton has taken **9 victories** at **Silverstone Circuit** from **2007 to 2024** (Grand Prix results only; sprint races excluded).,,,
+6,driver_circuit_record,How many victories has Lewis Hamilton taken at Silverstone?,qwen/qwen3.8-27b,"According to the data, Lewis Hamilton has 9 wins at Silverstone Circuit. These figures cover the seasons from 2007 to 2024 and reflect Grand Prix results only, with sprint races excluded.",,,
+7,driver_circuit_record,Fernando Alonso's podium record at Barcelona,openai/gpt-oss-120b,"The retrieved data does not contain any records for Fernando Alonso at the Montjuïc circuit, so I can’t provide his podium count there. (The available figures would cover Grand Prix results only; sprint races are excluded.)",,,
+7,driver_circuit_record,Fernando Alonso's podium record at Barcelona,openai/gpt-oss-20b,"The retrieved data does not include any podium record for Fernando Alonso at Barcelona (Circuit Montjuïc). Therefore I can’t provide a podium count. The figures that would be reported, if available, would cover Grand Prix results only, with sprint races excluded.",,,
+7,driver_circuit_record,Fernando Alonso's podium record at Barcelona,qwen/qwen3.8-27b,"The retrieved data is empty, so I can't provide any podium record for Fernando Alonso at Montjuïc.",,,
+8,driver_circuit_record,What is the best Daniel Ricciardo has managed at Monaco?,openai/gpt-oss-120b,"Daniel Ricciardo’s best result at the **Circuit de Monaco** is a **1st‑place finish** (a win).  
+
+- This figure comes from the record covering **2012 to 2024**.  
+- It reflects **Grand Prix results only**; sprint races are excluded.",,,
+8,driver_circuit_record,What is the best Daniel Ricciardo has managed at Monaco?,openai/gpt-oss-20b,"In the 2012‑2024 seasons, Daniel Ricciardo’s best finish at Circuit de Monaco was **1st place** (a win). This figure comes from Grand Prix results only; sprint races are excluded.",,,
+8,driver_circuit_record,What is the best Daniel Ricciardo has managed at Monaco?,qwen/qwen3.8-27b,"From 2012 to 2024, Daniel Ricciardo’s best finish at Circuit de Monaco was 1st place (Grand Prix results only; sprints excluded).",,,
+9,constructor_performance,How dependable were McLaren from 2015 to 2018?,openai/gpt-oss-120b,"From the 2015 season through the 2018 season, McLaren’s recorded reliability was **0.6728**. (This figure comes from the Grand Prix results only; sprint races are excluded.)",,,
+9,constructor_performance,How dependable were McLaren from 2015 to 2018?,openai/gpt-oss-20b,"In the 2015‑2018 seasons, McLaren entered 162 races and finished 109 of them classified, earning 195.0 points. They recorded 0 wins and 0 podiums. Their reliability was 0.6728, meaning they finished classified in about 67.28 % of the races they entered. These figures cover Grand Prix results only; sprint races are excluded.",,,
+9,constructor_performance,How dependable were McLaren from 2015 to 2018?,qwen/qwen3.8-27b,"From 2015 to 2018, McLaren made 162 entries and finished 109 races, resulting in a reliability figure of 0.6728. During this period, the team scored 195.0 points but recorded 0 wins and 0 podiums (Grand Prix results only; sprints excluded).",,,
+10,constructor_performance,What points total did Mercedes reach in 2019?,openai/gpt-oss-120b,"In the 2019 season, Mercedes scored **739.0 points** (Grand Prix results only; sprint races are excluded).",,,
+10,constructor_performance,What points total did Mercedes reach in 2019?,openai/gpt-oss-20b,"In the 2019 season, Mercedes scored **739.0 points** (Grand Prix results only; sprint races excluded).",,,
+10,constructor_performance,What points total did Mercedes reach in 2019?,qwen/qwen3.8-27b,"In the 2019 season, Mercedes reached a total of 739.0 points (Grand Prix results only; sprints excluded).",,,
+11,constructor_performance,How many victories did Red Bull collect in 2013?,openai/gpt-oss-120b,"In the 2013 season, **Red Bull** recorded **13** victories (Grand Prix results only; sprint races are excluded).",,,
+11,constructor_performance,How many victories did Red Bull collect in 2013?,openai/gpt-oss-20b,"In the 2013 season, Red Bull collected **13 victories** (Grand Prix results only; sprint races excluded).",,,
+11,constructor_performance,How many victories did Red Bull collect in 2013?,qwen/qwen3.8-27b,"In the 2013 season, Red Bull collected 13 wins (Grand Prix results only; sprints excluded).",,,
+12,constructor_performance,Give me the Renault team's reliability in 2020,openai/gpt-oss-120b,"In the 2020 season, the Renault team had a reliability of **0.8529** (i.e., about 85.29 %). This figure covers only the Grand Prix results for that year; sprint races are excluded.",,,
+12,constructor_performance,Give me the Renault team's reliability in 2020,openai/gpt-oss-20b,"In the 2020 season, Renault had a reliability of **0.8529** (Grand Prix results only; sprint races excluded).",,,
+12,constructor_performance,Give me the Renault team's reliability in 2020,qwen/qwen3.8-27b,"In the 2020 season, Renault had a reliability of 0.8529 (Grand Prix results only; sprints excluded).",,,
+13,head_to_head,"Between George Russell and Lewis Hamilton, who placed higher more times?",openai/gpt-oss-120b,"The data show that in the 68 shared Grand Prix races (sprint races excluded), **George Russell** finished ahead of **Lewis Hamilton** 34 times, and **Lewis Hamilton** finished ahead of **George Russell** 34 times.  
+
+So, between the two drivers, neither placed higher more often; they each were ahead the same number of times.",,,
+13,head_to_head,"Between George Russell and Lewis Hamilton, who placed higher more times?",openai/gpt-oss-20b,"Between George Russell and Lewis Hamilton, they placed higher the same number of times.  
+The data shows 68 shared races (Grand Prix results only; sprint races excluded), with George Russell ahead 34 times and Lewis Hamilton ahead 34 times.",,,
+13,head_to_head,"Between George Russell and Lewis Hamilton, who placed higher more times?",qwen/qwen3.8-27b,"The retrieved data does not allow me to determine who placed higher more times, as the figures show a tie: George Russell was ahead 34 times and Lewis Hamilton was ahead 34 times across their 68 shared races. The data also indicates that Lewis Hamilton scored 657.0 points compared to George Russell’s 645.0 points, with both drivers competing for Mercedes. These figures cover Grand Prix results only; sprint races are excluded.",,,
+14,head_to_head,Leclerc vs Sainz at Ferrari,openai/gpt-oss-120b,"Based on the data you provided, the head‑to‑head record between **Charles Leclerc** and **Carlos Sainz** while they were both driving for **Ferrari** is as follows:
+
+- They have competed together in **89** shared races.  
+- Leclerc finished ahead of Sainz in **53** of those races.  
+- Sainz finished ahead of Leclerc in **36** of those races.  
+- In those shared events, Leclerc accumulated **946.0** points, whereas Sainz accumulated **831.5** points.
+
+These figures pertain only to the Grand Prix results (sprint races are excluded). The specific seasons covered are not indicated in the supplied row, so I can’t provide a date range.",,,
+14,head_to_head,Leclerc vs Sainz at Ferrari,openai/gpt-oss-20b,"In the 89 races where Charles Leclerc and Carlos Sainz have both raced for Ferrari, Leclerc finished ahead 53 times and Sainz finished ahead 36 times. Leclerc has accumulated 946.0 points, while Sainz has 831.5 points. These figures cover all Grand Prix results only; sprint races are excluded.",,,
+14,head_to_head,Leclerc vs Sainz at Ferrari,qwen/qwen3.8-27b,"Based on the verified database records for Charles Leclerc and Carlos Sainz at Ferrari, the two drivers shared 89 races. In this head-to-head comparison, Charles Leclerc finished ahead of Carlos Sainz in 53 of those races, while Carlos Sainz finished ahead in 36. Regarding points, Charles Leclerc accumulated 946.0 points, whereas Carlos Sainz accumulated 831.5 points. These figures cover Grand Prix results only; sprint races are excluded.",,,
+15,head_to_head,Did Alonso outperform Stroll in 2023?,openai/gpt-oss-120b,"In the 2023 season (Grand Prix results only; sprint races are excluded), the data show that **Fernando Alonso** finished ahead of **Lance Stroll** in 18 of their 22 shared races, while Stroll was ahead in 4. Alonso also accumulated **198.0 points** compared with Stroll’s **68.0 points**.  
+
+So, based on the provided figures, Alonso did outperform Stroll in 2023.",,,
+15,head_to_head,Did Alonso outperform Stroll in 2023?,openai/gpt-oss-20b,"Yes. In the 2023 season, Fernando Alonso scored 198.0 points and Lance Stroll scored 68.0 points, with Alonso ahead in 18 of the 22 shared races. These figures cover the 2023 season only and are based on Grand Prix results (sprint races excluded).",,,
+15,head_to_head,Did Alonso outperform Stroll in 2023?,qwen/qwen3.8-27b,"Yes, Fernando Alonso outperformed Lance Stroll in the 2023 season. According to the data, both drivers competed for Aston Martin in 22 shared races. Fernando Alonso finished ahead of Lance Stroll in 18 of those races, while Lance Stroll finished ahead in 4. In terms of points, Fernando Alonso scored 198.0 points compared to Lance Stroll's 68.0 points. These figures cover the 2023 season and reflect Grand Prix results only, with sprint races excluded.",,,
+16,head_to_head,How did Button and Hamilton stack up as teammates?,openai/gpt-oss-120b,"During the seasons they shared a seat at **McLaren**, the two drivers competed in **58 Grand Prix races** (sprint races are excluded).
+
+- **Lewis Hamilton** finished ahead of his teammate **Jenson Button** in **32** of those races.  
+- **Jenson Button** finished ahead of Hamilton in **26** races.  
+
+In terms of points earned in those shared events:
+
+- **Jenson Button** accumulated **672.0 points**.  
+- **Lewis Hamilton** accumulated **657.0 points**.  
+
+So, over their time together, Hamilton finished ahead more often (32 vs 26), but Button scored slightly more points overall (672.0 vs 657.0).",,,
+16,head_to_head,How did Button and Hamilton stack up as teammates?,openai/gpt-oss-20b,"During their time as teammates at McLaren, they contested 58 races.  
+- Jenson Button finished ahead of Lewis Hamilton in 26 of those races, while Hamilton finished ahead in 32.  
+- Button scored 672.0 points, and Hamilton scored 657.0 points.  
+
+These figures are based on Grand Prix results only; sprint races are excluded.",,,
+16,head_to_head,How did Button and Hamilton stack up as teammates?,qwen/qwen3.8-27b,"As teammates at McLaren, Jenson Button and Lewis Hamilton shared 58 races. In those head-to-head comparisons, Lewis Hamilton was ahead 32 times, while Jenson Button was ahead 26 times. Over this period, Jenson Button accumulated 672.0 points, compared to 657.0 points for Lewis Hamilton. These figures cover Grand Prix results only; sprint races are excluded.",,,
+17,race_winner,Who took victory at the 2022 Hungarian Grand Prix?,openai/gpt-oss-120b,"The data shows that **Max Verstappen** finished in Position 1 at the 2022 Hungarian Grand Prix, so he was the race winner. (Grand Prix results only; sprint races are excluded.)",,,
+17,race_winner,Who took victory at the 2022 Hungarian Grand Prix?,openai/gpt-oss-20b,"Max Verstappen.  
+(2022 Hungarian Grand Prix – Grand Prix results only.)",,,
+17,race_winner,Who took victory at the 2022 Hungarian Grand Prix?,qwen/qwen3.8-27b,"In the 2022 season, Max Verstappen took victory at the Hungarian Grand Prix, finishing in Position 1 for Red Bull (Grand Prix results only; sprints excluded).",,,
+18,race_winner,Name the top three finishers of the 2017 Brazilian Grand Prix,openai/gpt-oss-120b,"The data shows the top three finishers of the 2017 Brazilian Grand Prix were:
+
+1. **Sebastian Vettel** – Position 1  
+2. **Valtteri Bottas** – Position 2  
+3. **Kimi Räikkönen** – Position 3  
+
+(These figures come from the Grand Prix results only; sprint races are excluded.)",,,
+18,race_winner,Name the top three finishers of the 2017 Brazilian Grand Prix,openai/gpt-oss-20b,"In the 2017 Brazilian Grand Prix, the top three finishers were:
+
+1. **Sebastian Vettel** – 1st place  
+2. **Valtteri Bottas** – 2nd place  
+3. **Kimi Räikkönen** – 3rd place  
+
+These figures come from the Grand Prix results only (sprint races excluded) for the 2017 season.",,,
+18,race_winner,Name the top three finishers of the 2017 Brazilian Grand Prix,qwen/qwen3.8-27b,"In the 2017 Brazilian Grand Prix, the top three finishers were Sebastian Vettel (Ferrari) in 1st place, Valtteri Bottas (Mercedes) in 2nd place, and Kimi Räikkönen (Ferrari) in 3rd place (Grand Prix results only; sprints excluded).",,,
+19,race_winner,Which team won the 2020 British Grand Prix?,openai/gpt-oss-120b,"The data shows that the driver who finished 1st in the 2020 British Grand Prix was **Lewis Hamilton**, whose **Constructor** is listed as **Mercedes**. Therefore, the winning team was **Mercedes**.
+
+*Scope: 2020 British Grand Prix (Grand Prix results only; sprint races excluded).*",,,
+19,race_winner,Which team won the 2020 British Grand Prix?,openai/gpt-oss-20b,"In the 2020 British Grand Prix, the winner was **Mercedes**.  
+The race result shows Lewis Hamilton in **Mercedes** finishing **Position 1** (Grand Prix results only; sprint races excluded).",,,
+19,race_winner,Which team won the 2020 British Grand Prix?,qwen/qwen3.8-27b,"In the 2020 season, Mercedes won the British Grand Prix, with Lewis Hamilton finishing in Position 1 (Grand Prix results only; sprints excluded).",,,
+20,race_winner,Show the top ten finishers of the 2021 Dutch Grand Prix,openai/gpt-oss-120b,"Here are the top‑ten finishers of the **2021 Dutch Grand Prix** (Grand Prix results only; sprint races are excluded):
+
+| Position | Driver | Constructor |
+|----------|--------|-------------|
+| 1 | Max Verstappen | Red Bull |
+| 2 | Lewis Hamilton | Mercedes |
+| 3 | Valtteri Bottas | Mercedes |
+| 4 | Pierre Gasly | AlphaTauri |
+| 5 | Charles Leclerc | Ferrari |
+| 6 | Fernando Alonso | Alpine F1 Team |
+| 7 | Carlos Sainz | Ferrari |
+| 8 | Sergio Pérez | Red Bull |
+| 9 | Esteban Ocon | Alpine F1 Team |
+| 10 | Lando Norris | McLaren |
+
+*Scope:* These figures cover the **2021 season** and reflect the official Grand Prix race results; sprint race data are not included.",,,
+20,race_winner,Show the top ten finishers of the 2021 Dutch Grand Prix,openai/gpt-oss-20b,"In the 2021 Dutch Grand Prix, the top ten finishers were:
+
+1. Max Verstappen (Red Bull) – 1st  
+2. Lewis Hamilton (Mercedes) – 2nd  
+3. Valtteri Bottas (Mercedes) – 3rd  
+4. Pierre Gasly (AlphaTauri) – 4th  
+5. Charles Leclerc (Ferrari) – 5th  
+6. Fernando Alonso (Alpine F1 Team) – 6th  
+7. Carlos Sainz (Ferrari) – 7th  
+8. Sergio Pérez (Red Bull) – 8th  
+9. Esteban Ocon (Alpine F1 Team) – 9th  
+10. Lando Norris (McLaren) – 10th  
+
+These figures cover the 2021 season and are based on Grand Prix results only; sprint races are excluded.",,,
+20,race_winner,Show the top ten finishers of the 2021 Dutch Grand Prix,qwen/qwen3.8-27b,"Here are the top ten finishers for the 2021 Dutch Grand Prix at Circuit Park Zandvoort, based on the provided data:
+
+1. Max Verstappen (Red Bull)
+2. Lewis Hamilton (Mercedes)
+3. Valtteri Bottas (Mercedes)
+4. Pierre Gasly (AlphaTauri)
+5. Charles Leclerc (Ferrari)
+6. Fernando Alonso (Alpine F1 Team)
+7. Carlos Sainz (Ferrari)
+8. Sergio Pérez (Red Bull)
+9. Esteban Ocon (Alpine F1 Team)
+10. Lando Norris (McLaren)
+
+These figures reflect Grand Prix results only; sprint races are excluded.",,,
+21,circuit_facts,In which country is the Hungaroring?,openai/gpt-oss-120b,The Hungaroring is located in **Hungary**.,,,
+21,circuit_facts,In which country is the Hungaroring?,openai/gpt-oss-20b,The Hungaroring is located in **Hungary**.,,,
+21,circuit_facts,In which country is the Hungaroring?,qwen/qwen3.8-27b,"The Hungaroring is located in Hungary. According to the data, it is situated in Budapest and has hosted a total of 39 races from the 1986 season through the 2024 season (Grand Prix results only; sprints excluded).",,,
+22,circuit_facts,How many Grands Prix has Silverstone hosted?,openai/gpt-oss-120b,"Silverstone Circuit has hosted **59** Grands Prix, covering the seasons from **1950** through **2024** (Grand Prix results only; sprint races are excluded).",,,
+22,circuit_facts,How many Grands Prix has Silverstone hosted?,openai/gpt-oss-20b,"Silverstone Circuit has hosted **59** Grand Prix races, from the first event in 1950 through the 2024 season.  
+(The figure covers Grand Prix results only; sprint races are excluded.)",,,
+22,circuit_facts,How many Grands Prix has Silverstone hosted?,qwen/qwen3.8-27b,"According to the data, Silverstone Circuit has hosted 59 Grands Prix. This figure covers the seasons from 1950 to 2024 and includes Grand Prix results only, with sprint races excluded.",,,
+23,circuit_facts,Whereabouts is Interlagos located?,openai/gpt-oss-120b,"Interlagos, officially the **Autódromo José Carlos Pace**, is located in **São Paulo**, **Brazil**.",,,
+23,circuit_facts,Whereabouts is Interlagos located?,openai/gpt-oss-20b,"Interlagos, officially the Autódromo José Carlos Pace, is located in São Paulo, Brazil. The data set records 41 races held there from 1973 through 2024, covering only Grand Prix results (sprint races excluded).",,,
+23,circuit_facts,Whereabouts is Interlagos located?,qwen/qwen3.8-27b,"The Autódromo José Carlos Pace is located in São Paulo, Brazil. This data covers the circuit's history from its first season in 1973 to its last in 2024, with a total of 41 races recorded (Grand Prix results only; sprints excluded).",,,
+24,circuit_facts,"Who has won the most at Spa, I mean most wins at Spa?",openai/gpt-oss-120b,"According to the data you provided, **Michael Schumacher** holds the record for the most Grand Prix victories at **Circuit de Spa‑Francorchamps**, with **6 wins**. (The figures refer to Grand Prix results only; sprint races are excluded.)",,,
+24,circuit_facts,"Who has won the most at Spa, I mean most wins at Spa?",openai/gpt-oss-20b,"Michael Schumacher has the most wins at Circuit de Spa‑Francorchamps with **6** victories.  
+The figures are based on Grand Prix results only; sprint races are excluded. The dataset does not specify the seasons covered.",,,
+24,circuit_facts,"Who has won the most at Spa, I mean most wins at Spa?",qwen/qwen3.8-27b,"Based on the retrieved data, Michael Schumacher has the most wins at the Circuit de Spa-Francorchamps with 6 wins.
+
+For context, the other drivers listed in the data are:
+*   Ayrton Senna: 5 wins
+*   Lewis Hamilton: 5 wins
+*   Jim Clark: 4 wins
+*   Kimi Räikkönen: 4 wins
+
+These figures represent Grand Prix results only; sprint races are excluded. The specific seasons covered are not detailed in the provided rows.",,,
+25,qualifying_grid,Which driver made up the most places from the grid at Silverstone in 2021?,openai/gpt-oss-120b,"The data show that, at the 2021 British Grand Prix on the Silverstone Circuit, the greatest number of places gained from the starting grid was **6**. Two drivers achieved this:
+
+- **Lance Stroll** – started 14th, finished 8th, **Places_Gained = 6**  
+- **Yuki Tsunoda** – started 16th, finished 10th, **Places_Gained = 6**
+
+No other driver in the list gained more than six places. (The figures cover the 2021 British Grand Prix Grand Prix results only; sprint races are excluded.)",,,
+25,qualifying_grid,Which driver made up the most places from the grid at Silverstone in 2021?,openai/gpt-oss-20b,"In the 2021 British Grand Prix at Silverstone, both **Lance Stroll** (Grid 14 → Finish 8, **Places_Gained 6**) and **Yuki Tsunoda** (Grid 16 → Finish 10, **Places_Gained 6**) made up the most places from the grid.  
+These figures cover the 2021 season’s Grand Prix results only; sprint races are excluded.",,,
+25,qualifying_grid,Which driver made up the most places from the grid at Silverstone in 2021?,qwen/qwen3.8-27b,"Based on the retrieved data for the 2021 British Grand Prix at Silverstone Circuit, two drivers tied for the most places gained from the grid: **Lance Stroll** and **Yuki Tsunoda**.
+
+*   **Lance Stroll** started on Grid 14 and finished 8th, gaining **6** places.
+*   **Yuki Tsunoda** started on Grid 16 and finished 10th, gaining **6** places.
+
+These figures cover the 2021 season only and reflect Grand Prix results (sprint races excluded).",,,
+26,qualifying_grid,Who was on pole for the 2022 French Grand Prix?,openai/gpt-oss-120b,"In the 2022 French Grand Prix, **Charles Leclerc** (Ferrari) was on pole, starting from **Grid 1**. (The figures cover Grand Prix results only; sprint races are excluded.)",,,
+26,qualifying_grid,Who was on pole for the 2022 French Grand Prix?,openai/gpt-oss-20b,"Charles Leclerc was on pole for the 2022 French Grand Prix.  
+(The data covers Grand Prix results only; sprint races are excluded.)",,,
+26,qualifying_grid,Who was on pole for the 2022 French Grand Prix?,qwen/qwen3.8-27b,"In the 2022 French Grand Prix, Charles Leclerc (Ferrari) started from Grid 1.",,,
+27,qualifying_grid,Count of pole positions for Lewis Hamilton in 2016,openai/gpt-oss-120b,"In the 2016 season, **Lewis Hamilton** started from grid position 1 a total of **12** times (i.e., 12 pole positions). This figure covers Grand Prix results only; sprint races are excluded.",,,
+27,qualifying_grid,Count of pole positions for Lewis Hamilton in 2016,openai/gpt-oss-20b,"In the 2016 season, Lewis Hamilton started from pole 12 times (Grand Prix results only; sprint races excluded).",,,
+27,qualifying_grid,Count of pole positions for Lewis Hamilton in 2016,qwen/qwen3.8-27b,"In the 2016 season, Lewis Hamilton started from grid position 1 in 12 races (Grand Prix results only; sprints excluded).",,,
+28,qualifying_grid,Who dropped the most positions at Monza in 2019?,openai/gpt-oss-120b,"At the 2019 Italian Grand Prix (Monza), **Carlos Sainz** dropped the most positions, falling from 7th on the grid to 20th at the finish – a loss of **13 places** (Places_Gained = ‑13).  
+
+*Scope: 2019 season, Grand Prix results only (sprint races excluded).*",,,
+28,qualifying_grid,Who dropped the most positions at Monza in 2019?,openai/gpt-oss-20b,"Carlos Sainz dropped the most positions at Monza in 2019, falling 13 places from the grid (grid 7 to finish 20) in the Italian Grand Prix. This figure comes from the Grand Prix result only; sprint races are not included.",,,
+28,qualifying_grid,Who dropped the most positions at Monza in 2019?,qwen/qwen3.8-27b,"Based on the provided data for the 2019 Italian Grand Prix at the Autodromo Nazionale di Monza, Carlos Sainz dropped the most positions. He started on Grid 7 and finished in 20th place, resulting in a loss of 13 places.
+
+For context, the other drivers in the dataset dropped fewer positions: Sebastian Vettel dropped 9 places (Grid 4 to Finish 13), Kevin Magnussen and Daniil Kvyat both dropped 7 places, and Lance Stroll dropped 3 places. These figures cover the 2019 season only and refer to Grand Prix results; sprint races are excluded.",,,
+29,pit_stops,Quickest pit stop of the 2021 Italian Grand Prix?,openai/gpt-oss-120b,"The fastest pit stop at the **2021 Italian Grand Prix** was made by **Daniel Ricciardo**, whose stop lasted **23.812 seconds** on **lap 22**.
+
+*Scope: figures are for the 2021 season, Grand Prix results only (sprint races excluded).*",,,
+29,pit_stops,Quickest pit stop of the 2021 Italian Grand Prix?,openai/gpt-oss-20b,"The quickest pit stop at the 2021 Italian Grand Prix was Daniel Ricciardo’s 23.812‑second stop on lap 22.  
+The data set covers only pit‑stop times for the 2021 Italian Grand Prix (Grand Prix results only; sprint races excluded).",,,
+29,pit_stops,Quickest pit stop of the 2021 Italian Grand Prix?,qwen/qwen3.8-27b,"The retrieved data does not include a specific ""quickest pit stop"" record or a definitive winner for that metric; it only lists five specific pit stop entries. Based on the provided rows, the shortest duration recorded is 23.812 seconds by Daniel Ricciardo on Lap 22. The other listed stops were: Sergio Pérez (23.906 seconds, Lap 26), George Russell (24.156 seconds, Lap 26), Nicholas Latifi (24.168 seconds, Lap 23), and Lando Norris (24.168 seconds, Lap 24). These figures are from the 2021 Italian Grand Prix (Grand Prix results only; sprints excluded).",,,
+30,pit_stops,What was the mean number of pit stops per driver at the 2022 Spanish Grand Prix?,openai/gpt-oss-120b,The data show that at the **2022 Spanish Grand Prix** the average number of pit stops per driver was **2.65**. (Grand Prix results only; sprint races are excluded.),,,
+30,pit_stops,What was the mean number of pit stops per driver at the 2022 Spanish Grand Prix?,openai/gpt-oss-20b,The mean number of pit stops per driver at the 2022 Spanish Grand Prix was **2.65** (Grand Prix results only; sprint races excluded).,,,
+30,pit_stops,What was the mean number of pit stops per driver at the 2022 Spanish Grand Prix?,qwen/qwen3.8-27b,"At the 2022 Spanish Grand Prix, the mean number of pit stops per driver was 2.65. This figure is based on 53 total stops made by 20 drivers who stopped.",,,
+31,pit_stops,Show Verstappen's pit stops in the 2021 French Grand Prix,openai/gpt-oss-120b,"In the **2021 French Grand Prix**, **Max Verstappen** made two pit stops:
+
+- **Lap 18** – duration **29.803 seconds**  
+- **Lap 32** – duration **30.123 seconds**
+
+*Scope: figures are for the 2021 season and cover the Grand Prix race only; sprint races are excluded.*",,,
+31,pit_stops,Show Verstappen's pit stops in the 2021 French Grand Prix,openai/gpt-oss-20b,"In the 2021 French Grand Prix, Max Verstappen made two pit stops: one on lap 18 lasting 29.803 seconds, and another on lap 32 lasting 30.123 seconds.  
+These figures cover the 2021 season and are based on Grand Prix results only (sprint races excluded).",,,
+31,pit_stops,Show Verstappen's pit stops in the 2021 French Grand Prix,qwen/qwen3.8-27b,"In the 2021 French Grand Prix, Max Verstappen made two pit stops. The first occurred on Lap 18 with a duration of ""29.803"" seconds, and the second occurred on Lap 32 with a duration of ""30.123"" seconds.",,,
+32,pit_stops,Which was the longest pit stop at the 2019 British Grand Prix?,openai/gpt-oss-120b,"The longest pit stop recorded for the 2019 British Grand Prix was **Sebastian Vettel’s** stop on **lap 38**, lasting **38.468 seconds**.
+
+*Scope: pit‑stop durations from the 2019 British Grand Prix (Grand Prix race only; sprint sessions are excluded).*",,,
+32,pit_stops,Which was the longest pit stop at the 2019 British Grand Prix?,openai/gpt-oss-20b,"The longest pit stop recorded at the 2019 British Grand Grand Prix was **Sebastian Vettel’s** stop, lasting **38.468 seconds**.  
+These figures come from the pit‑stop data for that race only.",,,
+32,pit_stops,Which was the longest pit stop at the 2019 British Grand Prix?,qwen/qwen3.8-27b,"Based on the retrieved data for the 2019 British Grand Prix, the longest pit stop was by Sebastian Vettel, who took 38.468 seconds on Lap 38.
+
+For context, the other recorded pit stops in this dataset were:
+*   Sergio Pérez: 38.032 seconds (Lap 24)
+*   Romain Grosjean: 33.562 seconds (Lap 1)
+*   Kevin Magnussen: 32.767 seconds (Lap 1)
+*   Lance Stroll: 30.400 seconds (Lap 13)
+
+These figures cover the 2019 season and refer to Grand Prix results only; sprint races are excluded.",,,
+33,season_champion,Who topped the championship in 2012?,openai/gpt-oss-120b,"In the 2012 season, **Sebastian Vettel** topped the championship, scoring **281.0 points** and achieving **5 wins** (Grand Prix results only; sprint races are excluded).",,,
+33,season_champion,Who topped the championship in 2012?,openai/gpt-oss-20b,"In the 2012 season, Sebastian Vettel topped the championship with 281.0 points and 5 wins (Grand Prix results only; sprint races excluded).",,,
+33,season_champion,Who topped the championship in 2012?,qwen/qwen3.8-27b,"In the 2012 season, Sebastian Vettel topped the championship with 281.0 points and 5 wins (Grand Prix results only; sprints excluded).",,,
+34,season_champion,Give the top 5 drivers of the 2015 standings,openai/gpt-oss-120b,"The 2015 season standings (Grand Prix results only; sprint races are excluded) list the top 5 drivers as follows:
+
+1. **Lewis Hamilton** – 381.0 points, 10 wins  
+2. **Nico Rosberg** – 322.0 points, 6 wins  
+3. **Sebastian Vettel** – 278.0 points, 3 wins  
+4. **Kimi Räikkönen** – 150.0 points, 0 wins  
+5. **Valtteri Bottas** – 136.0 points, 0 wins",,,
+34,season_champion,Give the top 5 drivers of the 2015 standings,openai/gpt-oss-20b,"Here are the top five drivers in the 2015 Formula 1 standings, based on the data you provided:
+
+1. **Lewis Hamilton** – 381.0 points, 10 wins  
+2. **Nico Rosberg** – 322.0 points, 6 wins  
+3. **Sebastian Vettel** – 278.0 points, 3 wins  
+4. **Kimi Räikkönen** – 150.0 points, 0 wins  
+5. **Valtteri Bottas** – 136.0 points, 0 wins  
+
+*Scope:* These figures cover the 2015 season only and are based on Grand Prix results; sprint races are excluded.",,,
+34,season_champion,Give the top 5 drivers of the 2015 standings,qwen/qwen3.8-27b,"In the 2015 season, the top 5 drivers were:
+
+1. Lewis Hamilton with 381.0 points and 10 wins
+2. Nico Rosberg with 322.0 points and 6 wins
+3. Sebastian Vettel with 278.0 points and 3 wins
+4. Kimi Räikkönen with 150.0 points and 0 wins
+5. Valtteri Bottas with 136.0 points and 0 wins
+
+These figures cover the 2015 season only and reflect Grand Prix results; sprint races are excluded.",,,
+35,season_champion,Which driver had the most wins in 2004?,openai/gpt-oss-120b,"In the 2004 season, **Michael Schumacher** recorded the highest number of Grand Prix wins, with **13 wins** (sprint races are excluded).",,,
+35,season_champion,Which driver had the most wins in 2004?,openai/gpt-oss-20b,"In the 2004 season, **Michael Schumacher** had the most wins, with **13** victories (Grand Prix results only; sprint races excluded).",,,
+35,season_champion,Which driver had the most wins in 2004?,qwen/qwen3.8-27b,"In the 2004 season, Michael Schumacher had the most wins with 13 (Grand Prix results only; sprints excluded).",,,
+36,season_champion,Which constructor was champion on points in 2008?,openai/gpt-oss-120b,"In the 2008 season, **Ferrari** led the constructors’ standings on points, scoring **172.0 points**. (The figures cover the 2008 World Championship season and reflect Grand Prix results only; sprint races are excluded.)",,,
+36,season_champion,Which constructor was champion on points in 2008?,openai/gpt-oss-20b,"In the 2008 season, **Ferrari** was the constructor champion on points, scoring **172.0** points (Grand Prix results only; sprint races excluded).",,,
+36,season_champion,Which constructor was champion on points in 2008?,qwen/qwen3.8-27b,"In the 2008 season, Ferrari was the constructor champion on points, scoring 172.0 points (Grand Prix results only; sprints excluded).",,,
+37,season_team_changes,Which drivers switched teams from 2022 to 2023?,openai/gpt-oss-120b,"The data show five drivers who changed teams between the 2022 and 2023 seasons (Grand Prix results only; sprint races are excluded):
+
+- **Daniel Ricciardo** moved from **McLaren** to **AlphaTauri**.  
+- **Fernando Alonso** moved from **Alpine F1 Team** to **Aston Martin**.  
+- **Nico Hülkenberg** moved from **Aston Martin** to **Haas F1 Team**.  
+- **Nyck de Vries** moved from **Williams** to **AlphaTauri**.  
+- **Pierre Gasly** moved from **AlphaTauri** to **Alpine F1 Team**.",,,
+37,season_team_changes,Which drivers switched teams from 2022 to 2023?,openai/gpt-oss-20b,"The drivers who changed teams between the 2022 and 2023 seasons are:
+
+- **Daniel Ricciardo** – from **McLaren** to **AlphaTauri**  
+- **Fernando Alonso** – from **Alpine F1 Team** to **Aston Martin**  
+- **Nico Hülkenberg** – from **Aston Martin** to **Haas F1 Team**  
+- **Nyck de Vries** – from **Williams** to **AlphaTauri**  
+- **Pierre Gasly** – from **AlphaTauri** to **Alpine F1 Team**  
+
+These changes cover the transition from the 2022 season to the 2023 season.",,,
+37,season_team_changes,Which drivers switched teams from 2022 to 2023?,qwen/qwen3.8-27b,"Based on the retrieved data for the 2022 to 2023 season transition, the following drivers switched teams:
+
+*   **Daniel Ricciardo** moved from **McLaren** to **AlphaTauri**.
+*   **Fernando Alonso** moved from **Alpine F1 Team** to **Aston Martin**.
+*   **Nico Hülkenberg** moved from **Aston Martin** to **Haas F1 Team**.
+*   **Nyck de Vries** moved from **Williams** to **AlphaTauri**.
+*   **Pierre Gasly** moved from **AlphaTauri** to **Alpine F1 Team**.
+
+These figures cover the team changes between the 2022 and 2023 seasons.",,,
+38,season_team_changes,Who moved teams between 2018 and 2019?,openai/gpt-oss-120b,"The data show the following drivers who changed teams between the 2018 and 2019 seasons (Grand Prix results only; sprint races excluded):
+
+- **Carlos Sainz** – from **Renault** to **McLaren**  
+- **Charles Leclerc** – from **Sauber** to **Ferrari**  
+- **Daniel Ricciardo** – from **Red Bull** to **Renault**  
+- **Kimi Räikkönen** – from **Ferrari** to **Alfa Romeo**  
+- **Lance Stroll** – from **Williams** to **Racing Point**  
+- **Pierre Gasly** – from **Toro Rosso** to **Red Bull**  
+- **Sergio Pérez** – from **Force India** to **Racing Point**  
+
+These are the only team moves recorded in the provided rows for the 2018‑2019 period.",,,
+38,season_team_changes,Who moved teams between 2018 and 2019?,openai/gpt-oss-20b,"Between 2018 and 2019 the following drivers changed teams:
+
+- Carlos Sainz moved from **Renault** to **McLaren**  
+- Charles Leclerc moved from **Sauber** to **Ferrari**  
+- Daniel Ricciardo moved from **Red Bull** to **Renault**  
+- Kimi Räikkönen moved from **Ferrari** to **Alfa Romeo**  
+- Lance Stroll moved from **Williams** to **Racing Point**  
+- Pierre Gasly moved from **Toro Rosso** to **Red Bull**  
+- Sergio Pérez moved from **Force India** to **Racing Point**
+
+These changes cover the 2018 and 2019 seasons, based on Grand Prix results only (sprint races excluded).",,,
+38,season_team_changes,Who moved teams between 2018 and 2019?,qwen/qwen3.8-27b,"Based on the retrieved data for the period between the 2018 and 2019 seasons, the following drivers moved teams:
+
+*   **Carlos Sainz** moved from **Renault** to **McLaren**.
+*   **Charles Leclerc** moved from **Sauber** to **Ferrari**.
+*   **Daniel Ricciardo** moved from **Red Bull** to **Renault**.
+*   **Kimi Räikkönen** moved from **Ferrari** to **Alfa Romeo**.
+*   **Lance Stroll** moved from **Williams** to **Racing Point**.
+*   **Pierre Gasly** moved from **Toro Rosso** to **Red Bull**.
+*   **Sergio Pérez** moved from **Force India** to **Racing Point**.
+
+These figures cover team changes between the 2018 and 2019 seasons.",,,
+39,season_team_changes,List the drivers who competed in 2005,openai/gpt-oss-120b,"The data shows that **27 drivers** took part in the 2005 Formula 1 season (Grand Prix results only; sprint races are excluded).  
+The drivers listed are:
+
+- Giancarlo Fisichella (Renault)  
+- Rubens Barrichello (Ferrari)  
+- Fernando Alonso (Renault)  
+- David Coulthard (Red Bull)  
+- Mark Webber (Williams)  
+- Juan Pablo Montoya (McLaren)  
+- Christian Klien (Red Bull)  
+- Kimi Räikkönen (McLaren)  
+- Jarno Trulli (Toyota)  
+- Felipe Massa (Sauber)  
+- Jenson Button (BAR)  
+- Ralf Schumacher (Toyota)  
+- Jacques Villeneuve (Sauber)  
+- Takuma Sato (BAR)  
+- Narain Karthikeyan (Jordan)  
+- Tiago Monteiro (Jordan)  
+- Patrick Friesacher (Minardi)  
+- Michael Schumacher (Ferrari)  
+- Nick Heidfeld (Williams)  
+- Christijan Albers (Minardi)  
+- Anthony Davidson (BAR)  
+- Pedro de la Rosa (McLaren)  
+- Alexander Wurz (McLaren)  
+- Vitantonio Liuzzi (Red Bull)  
+- Ricardo Zonta (Toyota)  
+- Robert Doornbos (Minardi)  
+- Antônio Pizzonia (Williams)  
+
+These are exactly the drivers recorded in the provided row for the 2005 season.",,,
+39,season_team_changes,List the drivers who competed in 2005,openai/gpt-oss-20b,"In the 2005 season, the following 27 drivers competed (Grand Prix results only; sprint races excluded):
+
+- Giancarlo Fisichella (Renault)  
+- Rubens Barrichello (Ferrari)  
+- Fernando Alonso (Renault)  
+- David Coulthard (Red Bull)  
+- Mark Webber (Williams)  
+- Juan Pablo Montoya (McLaren)  
+- Christian Klien (Red Bull)  
+- Kimi Räikkönen (McLaren)  
+- Jarno Trulli (Toyota)  
+- Felipe Massa (Sauber)  
+- Jenson Button (BAR)  
+- Ralf Schumacher (Toyota)  
+- Jacques Villeneuve (Sauber)  
+- Takuma Sato (BAR)  
+- Narain Karthikeyan (Jordan)  
+- Tiago Monteiro (Jordan)  
+- Patrick Friesacher (Minardi)  
+- Michael Schumacher (Ferrari)  
+- Nick Heidfeld (Williams)  
+- Christijan Albers (Minardi)  
+- Anthony Davidson (BAR)  
+- Pedro de la Rosa (McLaren)  
+- Alexander Wurz (McLaren)  
+- Vitantonio Liuzzi (Red Bull)  
+- Ricardo Zonta (Toyota)  
+- Robert Doornbos (Minardi)  
+- Antônio Pizzonia (Williams)",,,
+39,season_team_changes,List the drivers who competed in 2005,qwen/qwen3.8-27b,"In the 2005 season, there were 27 drivers who competed. The drivers were: Giancarlo Fisichella (Renault), Rubens Barrichello (Ferrari), Fernando Alonso (Renault), David Coulthard (Red Bull), Mark Webber (Williams), Juan Pablo Montoya (McLaren), Christian Klien (Red Bull), Kimi Räikkönen (McLaren), Jarno Trulli (Toyota), Felipe Massa (Sauber), Jenson Button (BAR), Ralf Schumacher (Toyota), Jacques Villeneuve (Sauber), Takuma Sato (BAR), Narain Karthikeyan (Jordan), Tiago Monteiro (Jordan), Patrick Friesacher (Minardi), Michael Schumacher (Ferrari), Nick Heidfeld (Williams), Christijan Albers (Minardi), Anthony Davidson (BAR), Pedro de la Rosa (McLaren), Alexander Wurz (McLaren), Vitantonio Liuzzi (Red Bull), Ricardo Zonta (Toyota), Robert Doornbos (Minardi), and Antônio Pizzonia (Williams).",,,
+40,season_team_changes,Who drove for McLaren in 2010?,openai/gpt-oss-120b,"In the 2010 season, McLaren’s driver lineup consisted of **Lewis Hamilton (McLaren)** and **Jenson Button (McLaren)**. (The data covers the 2010 season’s team‑driver assignments.)",,,
+40,season_team_changes,Who drove for McLaren in 2010?,openai/gpt-oss-20b,"In the 2010 season, McLaren’s drivers were **Lewis Hamilton (McLaren)** and **Jenson Button (McLaren)**.  
+The data covers the 2010 season’s Grand Prix results only; sprint races are excluded.",,,
+40,season_team_changes,Who drove for McLaren in 2010?,qwen/qwen3.8-27b,"In the 2010 season, the drivers for McLaren were ""Lewis Hamilton (McLaren)"" and ""Jenson Button (McLaren)"". The data indicates a total Driver_Count of 2. (Grand Prix results only; sprints excluded).",,,

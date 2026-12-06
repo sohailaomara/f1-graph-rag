@@ -1,0 +1,242 @@
+[
+ {
+  "question": "What was Charles Leclerc's points tally in 2023?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "Give me Sebastian Vettel's career win count",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "How often did Valtteri Bottas finish on a podium during 2019?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "What was Lando Norris's average finish in 2022?",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "Total points for Carlos Sainz in 2021",
+  "intent": "driver_season_stats"
+ },
+ {
+  "question": "What is Max Verstappen's average finishing position at Monza?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "How many victories has Lewis Hamilton taken at Silverstone?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "Fernando Alonso's podium record at Barcelona",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "What is the best Daniel Ricciardo has managed at Monaco?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "How well has Sergio Perez done at Baku?",
+  "intent": "driver_circuit_record"
+ },
+ {
+  "question": "How dependable were McLaren from 2015 to 2018?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "What points total did Mercedes reach in 2019?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "How many victories did Red Bull collect in 2013?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "Give me the Renault team's reliability in 2020",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "How many podiums did Ferrari take between 2000 and 2004?",
+  "intent": "constructor_performance"
+ },
+ {
+  "question": "Between George Russell and Lewis Hamilton, who placed higher more times?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Leclerc vs Sainz at Ferrari",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Did Alonso outperform Stroll in 2023?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "How did Button and Lewis Hamilton stack up as teammates?",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Compare Gasly with Ocon in 2023",
+  "intent": "head_to_head"
+ },
+ {
+  "question": "Who took victory at the 2022 Hungarian Grand Prix?",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Name the top three finishers of the 2017 Brazilian Grand Prix",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Which team won the 2020 British Grand Prix?",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Show the top ten finishers of the 2021 Dutch Grand Prix",
+  "intent": "race_winner"
+ },
+ {
+  "question": "Winner of the 2016 Spanish GP",
+  "intent": "race_winner"
+ },
+ {
+  "question": "In which country is the Hungaroring?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "How many Grands Prix has Silverstone hosted?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Whereabouts is Interlagos located?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Who has won the most at Spa, I mean most wins at Spa?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "What country is the Suzuka track in?",
+  "intent": "circuit_facts"
+ },
+ {
+  "question": "Which driver made up the most places from the grid at Silverstone in 2021?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Who was on pole for the 2022 French Grand Prix?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Count of pole positions for Lewis Hamilton in 2016",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Who dropped the most positions at Monza in 2019?",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Biggest gain from grid to flag at Interlagos in 2022",
+  "intent": "qualifying_grid"
+ },
+ {
+  "question": "Quickest pit stop of the 2021 Italian Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "What was the mean number of pit stops per driver at the 2022 Spanish Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Show Max Verstappen's pit stops in the 2021 French Grand Prix",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Which was the longest pit stop at the 2019 British Grand Prix?",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Fastest stop at the 2018 Chinese Grand Prix pit lane",
+  "intent": "pit_stops"
+ },
+ {
+  "question": "Who topped the championship in 2012?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Give the top 5 drivers of the 2015 standings",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Which driver had the most wins in 2004?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Which constructor was champion on points in 2008?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Who was points leader for 2010?",
+  "intent": "season_champion"
+ },
+ {
+  "question": "Which drivers switched teams from 2022 to 2023?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Who moved teams between 2018 and 2019?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "List the drivers who competed in 2005",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Who drove for McLaren in 2010?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Which drivers transferred for the 2021 season?",
+  "intent": "season_team_changes"
+ },
+ {
+  "question": "Predict Lewis Hamilton at the 2023 British Grand Prix",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "What are the chances of Alonso reaching the podium at the 2023 Monaco Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Will Sainz make the podium at the 2024 Italian Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Forecast: Russell starting P3 at the 2024 Austrian Grand Prix, predict podium",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Can Norris finish top three at the 2024 Dutch Grand Prix?",
+  "intent": "podium_prediction"
+ },
+ {
+  "question": "Is it going to rain in Cairo tomorrow?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "How do I cook koshari?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "What is Lewis Hamilton's net worth?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "Who is Charles Leclerc's girlfriend?",
+  "intent": "out_of_scope"
+ },
+ {
+  "question": "Which football club won the league?",
+  "intent": "out_of_scope"
+ }
+]
