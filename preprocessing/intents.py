@@ -98,6 +98,8 @@ def is_follow_up(text, rule):
     short = len(t.split()) <= 4 and not re.match(r"(who|what|where|which|how|predict|compare|why)\b", t)
     if re.match(r"(and|what about|how about|same for)\b", t) or short:
         return rule in (None, "driver_season_stats")
+    if rule is None and re.search(r"\b(second|third|fourth|fifth|2nd|3rd|4th|5th|runner[- ]?up)\b", t):
+        return True  # asks about another finishing position of the cached race
     return rule is None and bool(FOLLOW_UP.search(t))
 
 
