@@ -98,6 +98,7 @@ def handle(question):
         return say(ext["clarification"])
 
     state.intent = intent
+    old_cache = dict(state.cache)
     state.cache = extractor.merge(state.cache if follow_up else {}, ext["entities"])
     # Grid and qualifying belong to this message only.
     for slot in ("grid", "quali"):
@@ -111,6 +112,11 @@ def handle(question):
 
     try:
         ret = retriever.execute(intent, state.cache, question)
+        if ret["missing"] and not follow_up:  # fill only the gaps from the earlier conversation
+            retry = extractor.merge(old_cache, ext["entities"])
+            ret_retry = retriever.execute(intent, retry, question)
+            if not ret_retry["missing"]:
+                state.cache, ret = retry, ret_retry
     except Exception as exc:
         return say(f"Knowledge graph query failed: {type(exc).__name__}: {exc}")
     if ret["missing"]:
