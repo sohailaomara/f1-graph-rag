@@ -216,7 +216,7 @@ def prediction_view():
             col = cols[i % 2]
             state.setdefault(f"in_{name}", None)
             # No min/max on the widget: out-of-range values must be refused with a message, not clipped.
-            values[name] = col.number_input(f"{label} ({low} to {high})", step=float(step), key=f"in_{name}", help=help_text,
+            values[name] = col.number_input(f"{label} ({low} to {high})", step=float(step), value=None, key=f"in_{name}", help=help_text,
                                             format="%.0f" if isinstance(step, int) else "%.4f")
             if state.info is not None or state.cache.get("grid"):
                 if name in state.defaulted:
@@ -224,7 +224,9 @@ def prediction_view():
         submitted = st.form_submit_button("Predict")
     if not submitted:
         return
-    errors = features.validate(values)
+    missing = [f"{features.INPUTS[n][0]} is missing: enter a value between {features.INPUTS[n][1]} and {features.INPUTS[n][2]}."
+               for n, v in values.items() if v is None]
+    errors = missing or features.validate(values)
     if errors:
         for e in errors:
             st.error(e)
