@@ -97,6 +97,8 @@ def handle(question):
         state.pending = {"intent": intent, "question": question, "surname": ext["ambiguous_surname"], "follow_up": follow_up}
         return say(ext["clarification"])
 
+    if intent == "driver_season_stats" and ext["entities"].get("constructor_id") and not ext["entities"].get("driver_id"):
+        intent = "constructor_performance"  # a team was named, not a driver
     state.intent = intent
     old_cache = dict(state.cache)
     state.cache = extractor.merge(state.cache if follow_up else {}, ext["entities"])
@@ -112,7 +114,8 @@ def handle(question):
 
     try:
         ret = retriever.execute(intent, state.cache, question)
-        if ret["missing"] and not follow_up:  # fill only the gaps from the earlier conversation
+        named = any(ext["entities"].get(k) for k in ("driver_id", "constructor_id", "circuit_id", "race_id", "year", "start_year", "end_year"))
+        if ret["missing"] and not follow_up and not named:  # fill gaps only when the message named no entity
             retry = extractor.merge(old_cache, ext["entities"])
             ret_retry = retriever.execute(intent, retry, question)
             if not ret_retry["missing"]:
