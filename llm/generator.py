@@ -25,14 +25,15 @@ def build_grounded_prompt(question, intent, entities, records, few_shot=False):
         "Context:",
         f"Question: {question}",
         f"Intent: {intent}",
-        f"Entities: {json.dumps(entities)}",
-        f"Rows: {json.dumps(records, default=str)}",
+        f"Entities: {json.dumps(entities, ensure_ascii=False)}",
+        f"Rows: {json.dumps(records, default=str, ensure_ascii=False)}",
         "",
         "Task: Answer conversationally and precisely using ONLY the rows. Quote numbers and names exactly. "
         "Do not add any count or name that is not in the context. If the rows are not enough, say so. "
         "State the scope of the figures (the seasons covered; Grand Prix results only, sprint races excluded). "
         "When rows are ranked (fastest, slowest, most, top), the first row is the answer. "
         "Write plain words, never raw column names such as Places_Gained or From_Season.",
+        "Quote ratios exactly as given (for example 0.6728); do not convert them to percentages."
     ])
 
 def contribution_lines(contribs):
@@ -75,7 +76,7 @@ class LLMRunner:
         self.client = None
         if key:
             from groq import Groq
-            self.client = Groq(api_key=key, timeout=30)
+            self.client = Groq(api_key=key, timeout=30, max_retries=8)
         self.log_path = log_path
 
     def generate(self, prompt, model_id, records):
