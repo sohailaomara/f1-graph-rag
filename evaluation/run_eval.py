@@ -14,9 +14,11 @@ from llm.generator import AVAILABLE_MODELS, LLMRunner, build_grounded_prompt, bu
 
 DATA, OUT = Path("evaluation/data"), Path("evaluation/results")
 load = lambda n: json.loads((DATA / f"{n}.json").read_text(encoding="utf-8"))
-numbers = lambda s: {float(n) for n in re.findall(r"\d+(?:\.\d+)?", str(s).replace(",", ""))}
+WORD_NUMBERS = {"once": "1", "twice": "2", "thrice": "3"}  # "won twice" states the figure 2
+numbers = lambda s: {float(n) for n in re.findall(r"\d+(?:\.\d+)?", re.sub(r"\b(once|twice|thrice)\b", lambda m: WORD_NUMBERS[m.group()], str(s).lower()).replace(",", ""))}
 REFUSAL_CUES = ("do not have", "don't have", "cannot", "can't", "unable to", "not enough", "no data", "no rows",
-                "no records", "does not include", "does not contain", "which one")
+                "no records", "does not include", "does not contain", "which one", "no relevant", "outside the scope",
+                "out of scope", "outside the data", "not available")
 # Which returned columns an answer must state, chosen from the wording of the question.
 ASKED = [(r"points tally|points total|total points|how many points", "Points"), (r"win count|victor|\bwins\b", "Wins"),
          (r"podium", "Podiums"), (r"average finish", "Avg_Finish"), (r"mean number|average .*pit", "Avg_Stops_Per_Driver"),
