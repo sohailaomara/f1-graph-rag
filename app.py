@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import networkx as nx
 import streamlit as st
 
-from preprocessing.intents import IntentClassifier, is_follow_up, match_rule, reuses_cache, predict_rule_based
+from preprocessing.intents import is_follow_up, match_rule, reuses_cache, predict_rule_based
 from preprocessing.entities import EntityExtractor
 from retrieval.templates import GraphRetriever
 from llm.generator import LLMRunner, AVAILABLE_MODELS, build_grounded_prompt, build_explanation_prompt
@@ -14,10 +14,10 @@ REFUSAL = "I do not have the knowledge to answer that question."
 
 @st.cache_resource
 def load_services():
-    return (IntentClassifier(), EntityExtractor("data"), GraphRetriever("config.txt"), LLMRunner(),
+    return (EntityExtractor("data"), GraphRetriever("config.txt"), LLMRunner(),
             PodiumPredictor("artifacts/podium_model.joblib", "data"))
 
-intent_clf, extractor, retriever, llm, predictor = load_services()
+extractor, retriever, llm, predictor = load_services()
 state = st.session_state
 for key, default in {"messages": [], "intent": None, "cache": {}, "pending": None, "view": "Chat",
                      "info": None, "defaulted": set()}.items():
