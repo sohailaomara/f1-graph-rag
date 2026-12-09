@@ -7,6 +7,11 @@
 4. `python check_schema.py` and compare with the names used in `retrieval/templates.py`
 5. `streamlit run app.py`
 
+## Intent classification
+Deployed: rule-based (`predict_rule_based` in `preprocessing/intents.py`). The embedding classifier is implemented and
+evaluated on the same labelled set. See the intent comparison in the report (section 3) for accuracy, confusion matrices
+and the reason for this choice.
+
 ## Evaluation
     python evaluation/make_test_sets.py
     python -m evaluation.run_eval all
