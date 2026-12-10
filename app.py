@@ -17,6 +17,24 @@ def load_services():
     return (EntityExtractor("data"), GraphRetriever("config.txt"), LLMRunner(),
             PodiumPredictor("artifacts/podium_model.joblib", "data"))
 
+@st.cache_data
+def feature_medians():
+    table = predictor.store.table.query("split != 'warmup'")
+    cols = [n for n in features.INPUTS if n in table.columns]
+    return {k: float(v) for k, v in table[cols].median().items()}
+
+def default_value(name, candidate=None):
+    """A default for one feature, always inside its accepted range."""
+    _, low, high, step, _ = features.INPUTS[name]
+    v = candidate
+    if v is None or v != v:                      # missing or NaN: use the median
+        v = feature_medians().get(name)
+    if v is None or v != v:                      # no median either: middle of the range
+        v = (low + high) / 2
+    if isinstance(step, int):
+        v = round(v)
+    return float(min(max(v, low), high))
+
 extractor, retriever, llm, predictor = load_services()
 state = st.session_state
 for key, default in {"messages": [], "intent": None, "cache": {}, "pending": None, "view": "Chat",
@@ -60,10 +78,10 @@ def prefill():
         supplied["grid"] = c["grid"]
     if c.get("quali"):
         supplied["quali_eff"] = c["quali"]
-    med = predictor.store.table.query("split != 'warmup'")[["grid", "quali_eff", "circuit_fr_rate", "is_home", "team_form", "driver_form"]].median()
-    fallback = {k: float(med[k]) for k in med.index}
     for name in features.INPUTS:
-        state[f"in_{name}"] = float(supplied.get(name, values.get(name, fallback[name])))
+        # User-supplied values are kept as typed, so out-of-range ones are still refused with a message.
+        # Everything else is a default, clamped into the accepted range.
+        state[f"in_{name}"] = float(supplied[name]) if name in supplied else default_value(name, values.get(name))
     state.defaulted = set(features.INPUTS) - set(supplied)
     state.info = info
 
@@ -210,17 +228,19 @@ def chat_view():
 def prediction_view():
     st.header("Podium prediction")
     values = {}
+    for name in features.INPUTS:
+        if f"in_{name}" not in state:            # form opened directly, or its state was cleared
+            state[f"in_{name}"] = default_value(name)
+            state.defaulted.add(name)
     with st.form("predict"):
         cols = st.columns(2)
         for i, (name, (label, low, high, step, help_text)) in enumerate(features.INPUTS.items()):
             col = cols[i % 2]
-            state.setdefault(f"in_{name}", None)
             # No min/max on the widget: out-of-range values must be refused with a message, not clipped.
             values[name] = col.number_input(f"{label} ({low} to {high})", step=float(step), value=None, key=f"in_{name}", help=help_text,
                                             format="%.0f" if isinstance(step, int) else "%.4f")
-            if state.info is not None or state.cache.get("grid"):
-                if name in state.defaulted:
-                    col.caption(":gray[Default value (not supplied by you); you can edit it]")
+            if name in state.defaulted:
+                col.caption(":gray[Default value (not supplied by you); you can edit it]")
         submitted = st.form_submit_button("Predict")
     if not submitted:
         return
