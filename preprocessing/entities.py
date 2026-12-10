@@ -85,6 +85,14 @@ class EntityExtractor:
                 clarification = f"More than one driver is called {sur.title()} ({names}). Which one do you mean?"
             else:
                 hits.append((t.find(sur), group[0][0], group[0][1]))
+        if not hits and not clarification and not pending_surname:
+            # A bare first name ("what about Mick") names a driver when only one driver has that first name.
+            counts = self.drivers.assign(f=self.drivers.forename.map(norm)).groupby("f").driverId.count()
+            for tok in dict.fromkeys(re.findall(r"[a-z]+", t)):
+                if len(tok) >= 4 and counts.get(tok) == 1 and tok not in STOP_SURNAMES:
+                    r = self.drivers[self.drivers.forename.map(norm) == tok].iloc[0]
+                    hits.append((t.find(tok), r.driverId, f"{r.forename} {r.surname}"))
+                    break
         if pending_surname:
             # A reply to "which Hamilton?" is read first as a first name of that surname ("Lewis" is not Jackie Lewis).
             picked = [(0, r.driverId, f"{r.forename} {r.surname}") for r in self.drivers.itertuples()
